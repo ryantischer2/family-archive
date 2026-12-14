@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#103c3b"><meta name="description" content="A family history archive. Explore the branches, preserve the stories, and add to a shared family history."><title>Family Archive</title><link rel="stylesheet" href="./styles.css?v=20261213-profile-scroll-all-3"><script type="module" src="./app.js?v=20261213-profile-scroll"></script></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#103c3b"><meta name="description" content="A family history archive. Explore the branches, preserve the stories, and add to a shared family history."><title>Family Archive</title><link rel="stylesheet" href="./styles.css?v=20261214-story-reader-1"><script type="module" src="./app.js?v=20261214-story-reader-1"></script></head>
 <body>
  <a class="skip-link" href="#main">Skip to archive</a>
  <button class="nav-backdrop" id="nav-backdrop" aria-label="Close navigation" tabindex="-1" hidden></button>
@@ -58,6 +58,7 @@
   </main>
   <footer class="page-footer"><span>FAMILY ARCHIVE</span><span>Preserving the past. Making room for what comes next.</span><a href="./api/docs/">API reference</a></footer>
  </div>
+ <dialog id="story-reader" aria-labelledby="story-reader-title"><header class="reader-header"><div><div class="eyebrow">THE FULL STORY</div><h2 id="story-reader-title"></h2></div><button class="button" id="close-story-reader" autofocus><span data-icon="close"></span>Close</button></header><div id="story-reader-scroll" class="reader-scroll" tabindex="0" role="region" aria-label="Full story, research notes and sources"><article id="story-reader-content" class="reader-article"></article></div></dialog>
  <dialog id="form-dialog"><div class="dialog-head"><div><div class="eyebrow" id="dialog-eyebrow">GROW THE FAMILY STORY</div><h2 id="dialog-title"></h2></div><button class="icon-button close-dialog" aria-label="Close dialog"><span data-icon="close"></span></button></div><div id="dialog-body"></div></dialog>
  <dialog id="media-dialog" class="media-dialog"><div class="media-dialog-head"><h2 id="media-title"></h2><button class="icon-button" id="close-media" aria-label="Close memory"><span data-icon="close"></span></button></div><div id="media-content"></div><p id="media-caption"></p><div id="media-actions"></div></dialog>
  <dialog id="editor-dialog" class="editor-dialog"><div class="dialog-head"><div><div class="eyebrow">CONTRIBUTE TO OUR FAMILY STORY</div><h2>Who are you in the family tree?</h2></div></div><div id="editor-dialog-body"></div></dialog>

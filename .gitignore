@@ -1,0 +1,13 @@
+data/
+backups/
+logs/
+dist/
+node_modules/
+.env
+.env.*
+!.env.example
+*.sqlite*
+family-access.json
+*.tar.gz
+*.zip
+.DS_Store

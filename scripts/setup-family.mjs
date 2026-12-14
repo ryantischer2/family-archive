@@ -1,0 +1,10 @@
+import{existsSync,mkdirSync,writeFileSync}from'node:fs';import path from'node:path';
+const args=process.argv.slice(2),value=(flag,fallback)=>args.includes(flag)?args[args.indexOf(flag)+1]:fallback;
+const title=value('--name','Our Family Archive'),name=value('--person',null),dataDir=process.env.DATA_DIR||path.resolve('data');
+if(!name||name.startsWith('--'))throw Error('Provide the first family editor: npm run setup -- --name "Our Family" --person "Your Name"');
+if(existsSync(path.join(dataDir,'archive.sqlite'))||existsSync(path.join(dataDir,'seed.json')))throw Error('An archive already exists. Use its API to change records; setup will not overwrite it.');
+mkdirSync(dataDir,{recursive:true});
+const p={id:'first-family-member',name,birth:'',death:'',place:'',bio:'',notes:'',role:'Family member',profession:'',socialLinks:[],status:'Family testimony',sourceIds:[],coverMediaId:'',version:1};
+writeFileSync(path.join(dataDir,'seed.json'),JSON.stringify({people:[p],relationships:[],sources:[],media:[],documents:[],journeys:[],military:[]},null,2),{mode:0o600,flag:'wx'});
+writeFileSync(path.join(dataDir,'archive-config.json'),JSON.stringify({title,brand:title.replace(/\s*(family\s*)?archive$/i,'')||'FAMILY',description:'Our family history, sources, photographs and memories.',homePersonIds:[p.id],homeLabel:'Our family',branchPersonId:'',branchLabel:'Another branch',researchQuestions:[]},null,2),{mode:0o600,flag:'wx'});
+console.log('Family configuration created. Start with npm start; keep data/ private.');

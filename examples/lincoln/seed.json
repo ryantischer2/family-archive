@@ -1,0 +1,703 @@
+{
+  "people": [
+    {
+      "id": "abraham-lincoln",
+      "name": "Abraham Lincoln",
+      "birth": "1809-02-12",
+      "death": "1865-04-15",
+      "place": "Kentucky; Indiana; Springfield, Illinois; Washington, D.C.",
+      "bio": "Born to Thomas Lincoln and Nancy Hanks in Kentucky. The household later moved to Indiana and Illinois. He married Mary Todd in 1842; they raised four sons. A lawyer and the sixteenth U.S. president, he served from 1861 until his assassination in 1865.",
+      "notes": "Small historical example. Facts are summarized in new wording from the attached sources. Missing dates remain unknown in this dataset. It is not a complete genealogy.",
+      "profession": "Lawyer; sixteenth president of the United States",
+      "role": "Father of the four Lincoln sons",
+      "status": "Record-supported",
+      "socialLinks": [],
+      "sourceIds": [
+        "nps-family",
+        "nps-chronology",
+        "family-bible",
+        "lincoln-portrait-source"
+      ],
+      "coverMediaId": "lincoln-portrait",
+      "version": 1,
+      "updatedAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "mary-todd-lincoln",
+      "name": "Mary Todd Lincoln",
+      "birth": "1818-12-13",
+      "death": "1882-07-16",
+      "place": "Lexington, Kentucky; Springfield, Illinois; Washington, D.C.",
+      "bio": "Mary Ann Todd was born in Lexington and married Abraham Lincoln on 4 November 1842. She became first lady in 1861. Four sons were born to the couple; Robert was the only one to reach adulthood. She died in Springfield in 1882.",
+      "notes": "Small historical example. Facts are summarized in new wording from the attached sources. Missing dates remain unknown in this dataset. It is not a complete genealogy.",
+      "profession": "First lady of the United States",
+      "role": "Mother of the four Lincoln sons",
+      "status": "Record-supported",
+      "socialLinks": [],
+      "sourceIds": [
+        "nps-mary",
+        "nps-family",
+        "todd-family",
+        "family-bible",
+        "mary-portrait-source"
+      ],
+      "coverMediaId": "mary-portrait",
+      "version": 1,
+      "updatedAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "robert-todd-lincoln",
+      "name": "Robert Todd Lincoln",
+      "birth": "1843-08-01",
+      "death": "1926-07-26",
+      "place": "Springfield and Chicago, Illinois; Vermont",
+      "bio": "Abraham and Mary’s first son was born at Springfield’s Globe Tavern. He graduated from Harvard and served on General Grant’s staff. His later work included law, business, secretary of war and diplomatic service. He died at Hildene in Vermont.",
+      "notes": "Small historical example. Facts are summarized in new wording from the attached sources. Missing dates remain unknown in this dataset. It is not a complete genealogy.",
+      "profession": "Lawyer; businessman; secretary of war; diplomat",
+      "role": "Eldest Lincoln son",
+      "status": "Record-supported",
+      "socialLinks": [],
+      "sourceIds": [
+        "nps-robert",
+        "family-bible"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "edward-baker-lincoln",
+      "name": "Edward Baker “Eddie” Lincoln",
+      "birth": "1846-03-10",
+      "death": "1850-02-01",
+      "place": "Springfield, Illinois",
+      "bio": "The second son of Abraham and Mary Lincoln was born in their Springfield home. He died there shortly before his fourth birthday.",
+      "notes": "Small historical example. Facts are summarized in new wording from the attached sources. Missing dates remain unknown in this dataset. It is not a complete genealogy.",
+      "profession": "",
+      "role": "Second Lincoln son",
+      "status": "Record-supported",
+      "socialLinks": [],
+      "sourceIds": [
+        "nps-eddie",
+        "family-bible"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "william-wallace-lincoln",
+      "name": "William Wallace “Willie” Lincoln",
+      "birth": "1850-12-21",
+      "death": "1862-02-20",
+      "place": "Springfield, Illinois; Washington, D.C.",
+      "bio": "The third Lincoln son was born in Springfield. He and his younger brother Tad were close companions. Willie died at the White House when he was eleven.",
+      "notes": "Small historical example. Facts are summarized in new wording from the attached sources. Missing dates remain unknown in this dataset. It is not a complete genealogy.",
+      "profession": "",
+      "role": "Third Lincoln son",
+      "status": "Record-supported",
+      "socialLinks": [],
+      "sourceIds": [
+        "nps-willie",
+        "family-bible"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "thomas-tad-lincoln",
+      "name": "Thomas “Tad” Lincoln",
+      "birth": "1853-04-04",
+      "death": "1871-07-15",
+      "place": "Springfield, Illinois; Washington, D.C.",
+      "bio": "The youngest Lincoln son was named Thomas, after his grandfather, and nicknamed Tad by his father. He lived through the White House years and died at eighteen.",
+      "notes": "Small historical example. Facts are summarized in new wording from the attached sources. Missing dates remain unknown in this dataset. It is not a complete genealogy.",
+      "profession": "",
+      "role": "Youngest Lincoln son",
+      "status": "Record-supported",
+      "socialLinks": [],
+      "sourceIds": [
+        "nps-tad",
+        "family-bible"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "thomas-lincoln",
+      "name": "Thomas Lincoln",
+      "birth": "",
+      "death": "1851",
+      "place": "Virginia; Kentucky; Indiana; Illinois",
+      "bio": "Thomas married Nancy Hanks on 12 June 1806. Their children were Sarah, Abraham and an infant son Thomas. After Nancy died, he married Sarah Bush Johnston in 1819. He worked as a carpenter and farmer.",
+      "notes": "Small historical example. Facts are summarized in new wording from the attached sources. Missing dates remain unknown in this dataset. It is not a complete genealogy.",
+      "profession": "Carpenter; farmer",
+      "role": "Abraham Lincoln’s father",
+      "status": "Record-supported",
+      "socialLinks": [],
+      "sourceIds": [
+        "nps-thomas",
+        "nps-nancy",
+        "nps-sarah"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "nancy-hanks-lincoln",
+      "name": "Nancy Hanks Lincoln",
+      "birth": "1784",
+      "death": "1818-10-05",
+      "place": "Virginia; Kentucky; Indiana",
+      "bio": "Nancy married Thomas Lincoln in Kentucky in 1806. Their children included Sarah, Abraham and Thomas. The family moved to Indiana in 1816, where Nancy died two years later.",
+      "notes": "Small historical example. Facts are summarized in new wording from the attached sources. Missing dates remain unknown in this dataset. It is not a complete genealogy.",
+      "profession": "",
+      "role": "Abraham Lincoln’s mother",
+      "status": "Record-supported",
+      "socialLinks": [],
+      "sourceIds": [
+        "nps-nancy"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "sarah-bush-lincoln",
+      "name": "Sarah Bush Johnston Lincoln",
+      "birth": "",
+      "death": "1869",
+      "place": "Kentucky; Indiana; Illinois",
+      "bio": "Sarah married widower Thomas Lincoln on 2 December 1819. She brought children from her earlier marriage into the household. She became Abraham’s stepmother and remained close to him. This relationship is separate from biological parentage.",
+      "notes": "Small historical example. Facts are summarized in new wording from the attached sources. Missing dates remain unknown in this dataset. It is not a complete genealogy.",
+      "profession": "",
+      "role": "Abraham Lincoln’s stepmother",
+      "status": "Record-supported",
+      "socialLinks": [],
+      "sourceIds": [
+        "nps-sarah"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "sarah-lincoln",
+      "name": "Sarah Lincoln",
+      "birth": "1807-02-10",
+      "death": "",
+      "place": "Kentucky; Indiana",
+      "bio": "Sarah was the older sister of Abraham Lincoln and a daughter of Thomas Lincoln and Nancy Hanks. Her birth appears in the National Park Service’s account of the family.",
+      "notes": "Small historical example. Facts are summarized in new wording from the attached sources. Missing dates remain unknown in this dataset. It is not a complete genealogy.",
+      "profession": "",
+      "role": "Lincoln family",
+      "status": "Record-supported",
+      "socialLinks": [],
+      "sourceIds": [
+        "nps-thomas",
+        "nps-nancy"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "thomas-lincoln-infant",
+      "name": "Thomas Lincoln (infant)",
+      "birth": "1812",
+      "death": "",
+      "place": "Kentucky",
+      "bio": "A younger son of Thomas Lincoln and Nancy Hanks, and brother of Sarah and Abraham, died in infancy. No exact birth or death day is assigned in this example.",
+      "notes": "Small historical example. Facts are summarized in new wording from the attached sources. Missing dates remain unknown in this dataset. It is not a complete genealogy.",
+      "profession": "",
+      "role": "Lincoln family",
+      "status": "Record-supported",
+      "socialLinks": [],
+      "sourceIds": [
+        "nps-thomas",
+        "nps-nancy"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "robert-smith-todd",
+      "name": "Robert Smith Todd",
+      "birth": "",
+      "death": "",
+      "place": "Lexington, Kentucky",
+      "bio": "Mary Todd Lincoln’s father. His dates are not supplied in this selective example.",
+      "notes": "Small historical example. Facts are summarized in new wording from the attached sources. Missing dates remain unknown in this dataset. It is not a complete genealogy.",
+      "profession": "",
+      "role": "Lincoln family",
+      "status": "Record-supported",
+      "socialLinks": [],
+      "sourceIds": [
+        "todd-family"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "elizabeth-parker",
+      "name": "Elizabeth Parker Todd",
+      "birth": "",
+      "death": "",
+      "place": "Lexington, Kentucky",
+      "bio": "Mary Todd Lincoln’s mother, identified as Elizabeth Parker in the cited marriage account. Her dates are not supplied in this selective example.",
+      "notes": "Small historical example. Facts are summarized in new wording from the attached sources. Missing dates remain unknown in this dataset. It is not a complete genealogy.",
+      "profession": "",
+      "role": "Lincoln family",
+      "status": "Record-supported",
+      "socialLinks": [],
+      "sourceIds": [
+        "todd-family"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-13T00:00:00Z"
+    }
+  ],
+  "relationships": [
+    {
+      "id": "parent-abraham-lincoln-robert-todd-lincoln",
+      "type": "parent",
+      "fromId": "abraham-lincoln",
+      "toId": "robert-todd-lincoln",
+      "status": "Record-supported",
+      "note": "NPS family account and Lincoln family Bible, Library of Congress.",
+      "version": 1
+    },
+    {
+      "id": "parent-mary-todd-lincoln-robert-todd-lincoln",
+      "type": "parent",
+      "fromId": "mary-todd-lincoln",
+      "toId": "robert-todd-lincoln",
+      "status": "Record-supported",
+      "note": "NPS family account and Lincoln family Bible, Library of Congress.",
+      "version": 1
+    },
+    {
+      "id": "parent-abraham-lincoln-edward-baker-lincoln",
+      "type": "parent",
+      "fromId": "abraham-lincoln",
+      "toId": "edward-baker-lincoln",
+      "status": "Record-supported",
+      "note": "NPS family account and Lincoln family Bible, Library of Congress.",
+      "version": 1
+    },
+    {
+      "id": "parent-mary-todd-lincoln-edward-baker-lincoln",
+      "type": "parent",
+      "fromId": "mary-todd-lincoln",
+      "toId": "edward-baker-lincoln",
+      "status": "Record-supported",
+      "note": "NPS family account and Lincoln family Bible, Library of Congress.",
+      "version": 1
+    },
+    {
+      "id": "parent-abraham-lincoln-william-wallace-lincoln",
+      "type": "parent",
+      "fromId": "abraham-lincoln",
+      "toId": "william-wallace-lincoln",
+      "status": "Record-supported",
+      "note": "NPS family account and Lincoln family Bible, Library of Congress.",
+      "version": 1
+    },
+    {
+      "id": "parent-mary-todd-lincoln-william-wallace-lincoln",
+      "type": "parent",
+      "fromId": "mary-todd-lincoln",
+      "toId": "william-wallace-lincoln",
+      "status": "Record-supported",
+      "note": "NPS family account and Lincoln family Bible, Library of Congress.",
+      "version": 1
+    },
+    {
+      "id": "parent-abraham-lincoln-thomas-tad-lincoln",
+      "type": "parent",
+      "fromId": "abraham-lincoln",
+      "toId": "thomas-tad-lincoln",
+      "status": "Record-supported",
+      "note": "NPS family account and Lincoln family Bible, Library of Congress.",
+      "version": 1
+    },
+    {
+      "id": "parent-mary-todd-lincoln-thomas-tad-lincoln",
+      "type": "parent",
+      "fromId": "mary-todd-lincoln",
+      "toId": "thomas-tad-lincoln",
+      "status": "Record-supported",
+      "note": "NPS family account and Lincoln family Bible, Library of Congress.",
+      "version": 1
+    },
+    {
+      "id": "parent-thomas-lincoln-abraham-lincoln",
+      "type": "parent",
+      "fromId": "thomas-lincoln",
+      "toId": "abraham-lincoln",
+      "status": "Record-supported",
+      "note": "NPS biographies of Thomas and Nancy Hanks Lincoln.",
+      "version": 1
+    },
+    {
+      "id": "parent-nancy-hanks-lincoln-abraham-lincoln",
+      "type": "parent",
+      "fromId": "nancy-hanks-lincoln",
+      "toId": "abraham-lincoln",
+      "status": "Record-supported",
+      "note": "NPS biographies of Thomas and Nancy Hanks Lincoln.",
+      "version": 1
+    },
+    {
+      "id": "parent-thomas-lincoln-sarah-lincoln",
+      "type": "parent",
+      "fromId": "thomas-lincoln",
+      "toId": "sarah-lincoln",
+      "status": "Record-supported",
+      "note": "NPS biographies of Thomas and Nancy Hanks Lincoln.",
+      "version": 1
+    },
+    {
+      "id": "parent-nancy-hanks-lincoln-sarah-lincoln",
+      "type": "parent",
+      "fromId": "nancy-hanks-lincoln",
+      "toId": "sarah-lincoln",
+      "status": "Record-supported",
+      "note": "NPS biographies of Thomas and Nancy Hanks Lincoln.",
+      "version": 1
+    },
+    {
+      "id": "parent-thomas-lincoln-thomas-lincoln-infant",
+      "type": "parent",
+      "fromId": "thomas-lincoln",
+      "toId": "thomas-lincoln-infant",
+      "status": "Record-supported",
+      "note": "NPS biographies of Thomas and Nancy Hanks Lincoln.",
+      "version": 1
+    },
+    {
+      "id": "parent-nancy-hanks-lincoln-thomas-lincoln-infant",
+      "type": "parent",
+      "fromId": "nancy-hanks-lincoln",
+      "toId": "thomas-lincoln-infant",
+      "status": "Record-supported",
+      "note": "NPS biographies of Thomas and Nancy Hanks Lincoln.",
+      "version": 1
+    },
+    {
+      "id": "parent-robert-smith-todd-mary-todd-lincoln",
+      "type": "parent",
+      "fromId": "robert-smith-todd",
+      "toId": "mary-todd-lincoln",
+      "status": "Record-supported",
+      "note": "Parents identified in the cited Abraham Lincoln Historical Society account.",
+      "version": 1
+    },
+    {
+      "id": "parent-elizabeth-parker-mary-todd-lincoln",
+      "type": "parent",
+      "fromId": "elizabeth-parker",
+      "toId": "mary-todd-lincoln",
+      "status": "Record-supported",
+      "note": "Parents identified in the cited Abraham Lincoln Historical Society account.",
+      "version": 1
+    },
+    {
+      "id": "step-parent-sarah-bush-lincoln-abraham-lincoln",
+      "type": "step-parent",
+      "fromId": "sarah-bush-lincoln",
+      "toId": "abraham-lincoln",
+      "status": "Record-supported",
+      "note": "NPS: Sarah Bush Johnston married Thomas after Nancy’s death; she was Abraham’s stepmother.",
+      "version": 1
+    },
+    {
+      "id": "partner-abraham-lincoln-mary-todd-lincoln",
+      "type": "partner",
+      "fromId": "abraham-lincoln",
+      "toId": "mary-todd-lincoln",
+      "status": "Record-supported",
+      "note": "NPS chronology and Lincoln family Bible.",
+      "version": 1,
+      "marriageDate": "1842-11-04",
+      "marriageNote": "National Park Service chronology and Library of Congress family Bible description."
+    },
+    {
+      "id": "partner-thomas-lincoln-nancy-hanks-lincoln",
+      "type": "partner",
+      "fromId": "thomas-lincoln",
+      "toId": "nancy-hanks-lincoln",
+      "status": "Record-supported",
+      "note": "NPS parents’ biographies.",
+      "version": 1,
+      "marriageDate": "1806-06-12",
+      "marriageNote": "National Park Service biographies of Thomas and Nancy."
+    },
+    {
+      "id": "partner-thomas-lincoln-sarah-bush-lincoln",
+      "type": "partner",
+      "fromId": "thomas-lincoln",
+      "toId": "sarah-bush-lincoln",
+      "status": "Record-supported",
+      "note": "NPS Sarah Bush Johnston biography.",
+      "version": 1,
+      "marriageDate": "1819-12-02",
+      "marriageNote": "National Park Service Sarah Bush Johnston biography."
+    }
+  ],
+  "sources": [
+    {
+      "id": "nps-family",
+      "title": "The Lincoln family — National Park Service",
+      "url": "https://www.nps.gov/liho/learn/historyculture/the-lincoln-family.htm",
+      "type": "Historical institution biography",
+      "notes": "Overview of Abraham and Mary Lincoln, their four sons, Abraham’s parents and stepmother. The example is selective; it does not claim an exhaustive family tree.",
+      "version": 1
+    },
+    {
+      "id": "nps-chronology",
+      "title": "Lincoln chronology — National Park Service",
+      "url": "https://www.nps.gov/liho/learn/historyculture/lincolnchronology.htm",
+      "type": "Historical institution biography",
+      "notes": "Dates of Abraham’s birth, family movements, 1832 militia service, marriage and children. Distinguish migration within the United States from an overseas arrival.",
+      "version": 1
+    },
+    {
+      "id": "nps-robert",
+      "title": "Robert Todd Lincoln — National Park Service",
+      "url": "https://www.nps.gov/liho/learn/historyculture/robertlincoln.htm",
+      "type": "Historical institution biography",
+      "notes": "Institutional biography read for the profile facts, dates and family relationships used in this example. Original wording is not reproduced.",
+      "version": 1
+    },
+    {
+      "id": "nps-eddie",
+      "title": "Edward Baker Lincoln — National Park Service",
+      "url": "https://www.nps.gov/liho/learn/historyculture/edwardlincoln.htm",
+      "type": "Historical institution biography",
+      "notes": "Institutional biography read for the profile facts, dates and family relationships used in this example. Original wording is not reproduced.",
+      "version": 1
+    },
+    {
+      "id": "nps-willie",
+      "title": "William Wallace Lincoln — National Park Service",
+      "url": "https://www.nps.gov/liho/learn/historyculture/willie.htm",
+      "type": "Historical institution biography",
+      "notes": "Institutional biography read for the profile facts, dates and family relationships used in this example. Original wording is not reproduced.",
+      "version": 1
+    },
+    {
+      "id": "nps-tad",
+      "title": "Thomas Tad Lincoln — National Park Service",
+      "url": "https://www.nps.gov/liho/learn/historyculture/tad.htm",
+      "type": "Historical institution biography",
+      "notes": "Institutional biography read for the profile facts, dates and family relationships used in this example. Original wording is not reproduced.",
+      "version": 1
+    },
+    {
+      "id": "nps-thomas",
+      "title": "Thomas Lincoln — National Park Service",
+      "url": "https://www.nps.gov/liho/learn/historyculture/father.htm",
+      "type": "Historical institution biography",
+      "notes": "Institutional biography read for the profile facts, dates and family relationships used in this example. Original wording is not reproduced.",
+      "version": 1
+    },
+    {
+      "id": "nps-nancy",
+      "title": "Nancy Hanks Lincoln — National Park Service",
+      "url": "https://www.nps.gov/liho/learn/historyculture/nancy.htm",
+      "type": "Historical institution biography",
+      "notes": "Institutional biography read for the profile facts, dates and family relationships used in this example. Original wording is not reproduced.",
+      "version": 1
+    },
+    {
+      "id": "nps-sarah",
+      "title": "Sarah Bush Johnston Lincoln — National Park Service",
+      "url": "https://www.nps.gov/liho/learn/historyculture/sarabush.htm",
+      "type": "Historical institution biography",
+      "notes": "Institutional biography read for the profile facts, dates and family relationships used in this example. Original wording is not reproduced.",
+      "version": 1
+    },
+    {
+      "id": "nps-mary",
+      "title": "Mary Todd Lincoln — National Park Service",
+      "url": "https://www.nps.gov/liho/learn/historyculture/marylincoln.htm",
+      "type": "Historical institution biography",
+      "notes": "Institutional biography read for the profile facts, dates and family relationships used in this example. Original wording is not reproduced.",
+      "version": 1
+    },
+    {
+      "id": "todd-family",
+      "title": "Marriage to Mary Todd — Abraham Lincoln Historical Society",
+      "url": "https://www.abraham-lincoln-history.org/marriage-to-mary-todd/",
+      "type": "Historical institution biography",
+      "notes": "Identifies Mary’s parents as Robert Smith Todd and Elizabeth Parker. Their dates are intentionally left blank in this example.",
+      "version": 1
+    },
+    {
+      "id": "family-bible",
+      "title": "The Lincoln family Bible — Library of Congress",
+      "url": "https://www.loc.gov/exhibits/lincoln/young-lincoln.html#obj2",
+      "type": "Original family record — institutional description",
+      "notes": "The Library describes the original record of the 1842 marriage, births of the four sons and Edward’s death. Abraham began the entries; Robert wrote later entries. View the linked originals at the repository. This example does not pretend that a modern biography is an original vital record.",
+      "version": 1
+    },
+    {
+      "id": "lincoln-portrait-source",
+      "title": "Abraham Lincoln — Gardner portrait — Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/96522529/",
+      "type": "Historic photograph",
+      "notes": "Alexander Gardner; later photographic print attributed to Rice. Library of Congress, ppmsca 19301. Repository states no known restrictions on publication. Historical image; software license does not change the image’s rights status.",
+      "version": 1
+    },
+    {
+      "id": "mary-portrait-source",
+      "title": "Mary Todd Lincoln — Brady studio portrait — Library of Congress",
+      "url": "https://www.loc.gov/pictures/item/2008680394/",
+      "type": "Historic photograph",
+      "notes": "Brady studio carte-de-visite. Library of Congress, ppmsca 19223 (recto). Repository states no known restrictions on publication. Historical image; software license does not change the image’s rights status.",
+      "version": 1
+    }
+  ],
+  "media": [
+    {
+      "id": "lincoln-portrait",
+      "filename": "abraham-lincoln.jpg",
+      "title": "Abraham Lincoln — Gardner portrait",
+      "kind": "photo",
+      "mime": "image/jpeg",
+      "date": "1863-11-08",
+      "personIds": [
+        "abraham-lincoln"
+      ],
+      "caption": "Alexander Gardner; later photographic print attributed to Rice. Library of Congress, ppmsca 19301. https://www.loc.gov/pictures/item/96522529/ No known restrictions on publication. Downloaded 13 December 2026; original repository JPEG preserved.",
+      "version": 1,
+      "createdAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "mary-portrait",
+      "filename": "mary-lincoln.jpg",
+      "title": "Mary Todd Lincoln — Brady studio portrait",
+      "kind": "photo",
+      "mime": "image/jpeg",
+      "date": "1861–1865",
+      "personIds": [
+        "mary-todd-lincoln"
+      ],
+      "caption": "Brady studio carte-de-visite. Library of Congress, ppmsca 19223 (recto). https://www.loc.gov/pictures/item/2008680394/ No known restrictions on publication. Downloaded 13 December 2026; original repository JPEG preserved.",
+      "version": 1,
+      "createdAt": "2026-12-13T00:00:00Z"
+    }
+  ],
+  "documents": [],
+  "journeys": [
+    {
+      "id": "lincoln-migration",
+      "title": "From Kentucky to a home in Springfield",
+      "branch": "Lincoln",
+      "period": "1816–1837",
+      "origin": "Kentucky, United States",
+      "destination": "Springfield, Illinois, United States",
+      "status": "Institutional chronology",
+      "summary": "A documented domestic migration, not an overseas arrival.",
+      "story": "The Lincoln household moved from Kentucky to Indiana in 1816 and to Illinois in 1830. Abraham left the household the following year and later settled in Springfield. This example uses the migration section for movement within America; it does not invent a passenger voyage.",
+      "nameHistory": "The sources use Lincoln consistently in the immediate family shown here. Mary Todd became Mary Todd Lincoln after marriage. This example does not establish earlier surname origins.",
+      "questions": "Consult the original records behind the institutional biographies before extending the tree.",
+      "personIds": [
+        "abraham-lincoln",
+        "thomas-lincoln",
+        "nancy-hanks-lincoln",
+        "sarah-bush-lincoln"
+      ],
+      "sourceIds": [
+        "nps-chronology"
+      ],
+      "mediaIds": [
+        "lincoln-portrait"
+      ],
+      "events": [
+        {
+          "date": "1816",
+          "title": "Kentucky to Indiana",
+          "detail": "The Lincoln family moved to Indiana.",
+          "evidence": "NPS chronology"
+        },
+        {
+          "date": "1830",
+          "title": "Indiana to Illinois",
+          "detail": "The family moved to Illinois.",
+          "evidence": "NPS chronology"
+        },
+        {
+          "date": "1837",
+          "title": "Abraham settles in Springfield",
+          "detail": "His law career brought him to Springfield.",
+          "evidence": "NPS chronology"
+        }
+      ],
+      "version": 1,
+      "updatedAt": "2026-12-13T00:00:00Z"
+    }
+  ],
+  "military": [
+    {
+      "id": "abraham-militia",
+      "personId": "abraham-lincoln",
+      "status": "Record-supported service",
+      "branch": "Illinois militia",
+      "rank": "Captain (elected)",
+      "conflict": "Black Hawk War",
+      "serviceDates": "1832",
+      "unit": "",
+      "theater": "",
+      "summary": "The National Park Service chronology records Lincoln’s election as a militia captain on 21 April 1832. It describes 51 days of service without combat.",
+      "story": "The National Park Service chronology records Lincoln’s election as a militia captain on 21 April 1832. It describes 51 days of service without combat. This small historical example summarizes an institutional account. It contains no original personal service file and makes no claim about unrecorded deployments or battles.",
+      "researchNotes": "Institutional biography or chronology reviewed; original enlistment, muster and discharge documents have not been reproduced in this example.",
+      "nextSteps": "Consult original service and muster records for the full chronology.",
+      "searchState": "Institutional account reviewed",
+      "reviewedAt": "2026-12-13",
+      "sourceIds": [
+        "nps-chronology"
+      ],
+      "mediaIds": [
+        "lincoln-portrait"
+      ],
+      "events": [],
+      "queries": [],
+      "version": 1,
+      "updatedAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "robert-army",
+      "personId": "robert-todd-lincoln",
+      "status": "Record-supported service",
+      "branch": "United States Army",
+      "rank": "Captain",
+      "conflict": "American Civil War",
+      "serviceDates": "1865",
+      "unit": "",
+      "theater": "",
+      "summary": "The National Park Service biography places Robert on General Ulysses S. Grant’s staff as a captain and at Appomattox when Lee surrendered.",
+      "story": "The National Park Service biography places Robert on General Ulysses S. Grant’s staff as a captain and at Appomattox when Lee surrendered. This small historical example summarizes an institutional account. It contains no original personal service file and makes no claim about unrecorded deployments or battles.",
+      "researchNotes": "Institutional biography or chronology reviewed; original enlistment, muster and discharge documents have not been reproduced in this example.",
+      "nextSteps": "Consult original service and muster records for the full chronology.",
+      "searchState": "Institutional account reviewed",
+      "reviewedAt": "2026-12-13",
+      "sourceIds": [
+        "nps-robert"
+      ],
+      "mediaIds": [],
+      "events": [],
+      "queries": [],
+      "version": 1,
+      "updatedAt": "2026-12-13T00:00:00Z"
+    }
+  ],
+  "documentInbox": []
+}

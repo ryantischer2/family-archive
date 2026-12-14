@@ -1,0 +1,35 @@
+{
+  "title": "The Lincoln Family Archive",
+  "brand": "LINCOLN",
+  "description": "An open source family-history archive, illustrated with a small, sourced Lincoln family example. This is a teaching collection, not an exhaustive genealogy.",
+  "homePersonIds": [
+    "robert-todd-lincoln",
+    "edward-baker-lincoln",
+    "william-wallace-lincoln",
+    "thomas-tad-lincoln"
+  ],
+  "homeLabel": "The Lincoln children",
+  "branchPersonId": "mary-todd-lincoln",
+  "branchLabel": "Mary’s family",
+  "researchQuestions": [
+    [
+      "A family in their own handwriting",
+      "The Lincoln family Bible records the marriage and the births of four sons. Follow the Library of Congress citation to compare the original entries.",
+      "abraham-lincoln",
+      "Original record"
+    ],
+    [
+      "A stepmother, clearly distinguished",
+      "Sarah Bush Johnston Lincoln was Abraham’s stepmother. Her connection is recorded separately from Nancy Hanks Lincoln’s biological parent link.",
+      "sarah-bush-lincoln",
+      "Family structure"
+    ],
+    [
+      "More than a famous surname",
+      "This small example preserves known relationships and leaves unsupported dates blank. Add your own research and sources in a self-hosted archive.",
+      "robert-todd-lincoln",
+      "Research note"
+    ]
+  ],
+  "journeyHeroMediaId": "lincoln-portrait"
+}

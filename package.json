@@ -1,0 +1,24 @@
+{
+  "name": "family-archive",
+  "version": "1.0.0",
+  "description": "A self-hosted family tree, memories and genealogy archive with a versioned API and public audit log.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/*.test.mjs",
+    "demo:build": "node scripts/build-demo.mjs",
+    "demo:serve": "node scripts/serve-demo.mjs",
+    "setup": "node scripts/setup-family.mjs",
+    "api": "node scripts/family-api.mjs",
+    "backup": "node scripts/backup.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ryantischer2/family-archive.git"
+  }
+}

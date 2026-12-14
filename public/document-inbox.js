@@ -12,4 +12,3 @@ export function createDocumentInboxSection({getState,esc,icon,api,refresh,showFo
  $('#inbox-search').addEventListener('input',render);$('#inbox-status').addEventListener('change',render);$('#upload-documents').addEventListener('click',showUpload);
  return {render,showUpload};
 }
-

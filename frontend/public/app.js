@@ -55,7 +55,7 @@ const icon=name=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${icons[n
 function hydrateIcons(){document.querySelectorAll('[data-icon]').forEach(el=>el.innerHTML=icon(el.dataset.icon));}
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=url=>{try{const u=new URL(url);if(!['http:','https:'].includes(u.protocol))return '';if(u.origin===location.origin)return esc(u.pathname+u.search+u.hash);return esc(u.href);}catch{return '';}};
-let state={people:[],relationships:[],sources:[],media:[],documents:[],journeys:[],military:[]},view='tree',selected=archiveConfig.homePersonIds[0]||'',root='children',profileTab='story',direction='ancestors',depth=2,zoom=1,expanded=new Set(),collapsed=new Set(),mediaFilter='all',library=null,toastTimer;
+let state={people:[],relationships:[],sources:[],media:[],documents:[],journeys:[],military:[]},view='tree',selected=archiveConfig.homePersonIds[0]||'',root='children',profileTab='story',direction='ancestors',depth=archiveConfig.defaultDepth||2,zoom=1,expanded=new Set(),collapsed=new Set(),mediaFilter='all',library=null,toastTimer;
 const person=id=>state.people.find(p=>p.id===id);
 const parents=id=>state.relationships.filter(r=>r.type==='parent'&&r.toId===id).map(r=>person(r.fromId)).filter(Boolean);
 const children=id=>state.relationships.filter(r=>r.type==='parent'&&r.fromId===id).map(r=>person(r.toId)).filter(Boolean);
@@ -97,7 +97,7 @@ function renderTree(){
 }
 function openPerson(id){if(!person(id))return;selected=id;profileTab='story';if(view!=='tree')setView('tree');else{renderTree();renderProfile();}if(matchMedia('(max-width:650px)').matches)$('#profile').classList.add('mobile-open');$('#profile').scrollTop=0;treeHash();}
 function resetTreeControls(){
- direction='ancestors';depth=2;zoom=1;expanded.clear();collapsed.clear();
+ direction='ancestors';depth=archiveConfig.defaultDepth||2;zoom=1;expanded.clear();collapsed.clear();
  $('#generations').value=String(depth);
  document.querySelectorAll('[data-direction]').forEach(el=>el.classList.toggle('selected',el.dataset.direction===direction));
  $('#profile').classList.remove('mobile-open');
@@ -210,6 +210,7 @@ document.addEventListener('click',async e=>{
  if(b.dataset.portrait)return showUpload(b.dataset.portrait,true);
  if(b.dataset.upload)return showUpload(b.dataset.upload);
  if(b.dataset.source)return showSourceForm(b.dataset.source);
+ if(b.dataset.featuredPerson){const item=archiveConfig.featuredBranches?.find(x=>x.personId===b.dataset.featuredPerson);if(!item)return;focusTree(item.personId,true);direction=item.direction||'ancestors';depth=item.depth||3;$('#generations').value=String(depth);document.querySelectorAll('[data-direction]').forEach(el=>el.classList.toggle('selected',el.dataset.direction===direction));renderTree();treeHash();return;}
  if(b.dataset.focus)return focusTree(b.dataset.focus);
  if(b.dataset.openMedia)return openMedia(b.dataset.openMedia);
  if(b.classList.contains('close-dialog'))return dialog.close();
@@ -282,6 +283,8 @@ function applyArchiveBranding(){
  document.querySelector('.brand').setAttribute('aria-label',archiveConfig.title+' home');
  document.querySelector('.side-bottom>div').innerHTML=esc(archiveConfig.demo?'Historical family example':'Self-hosted family archive')+'<small>'+esc(archiveConfig.demo?'GitHub Pages · Read only':'Public reading · family code to edit')+'</small>';
  document.querySelector('.page-footer>span').textContent=archiveConfig.title.toUpperCase();
+ $('#generations').value=String(depth);
+ if(archiveConfig.featuredBranches?.length){const features=document.createElement('div');features.className='featured-branches';features.setAttribute('aria-label','Explore featured family branches');features.innerHTML=archiveConfig.featuredBranches.map(x=>`<button data-featured-person="${esc(x.personId)}"><strong>${esc(x.label)}</strong><span>${esc(x.description)}</span></button>`).join('');document.querySelector('#view-tree').prepend(features);}
  document.querySelector('#branch-tree').innerHTML=icon('tree')+esc(archiveConfig.branchLabel||'Another branch');
  document.querySelector('#branch-tree').hidden=!archiveConfig.branchPersonId;
  document.querySelector('#home-tree').title='Return to '+archiveConfig.homeLabel;

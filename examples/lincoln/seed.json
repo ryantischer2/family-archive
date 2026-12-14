@@ -52,16 +52,18 @@
       "death": "1926-07-26",
       "place": "Springfield and Chicago, Illinois; Vermont",
       "bio": "Abraham and Mary’s first son was born at Springfield’s Globe Tavern. He graduated from Harvard and served on General Grant’s staff. His later work included law, business, secretary of war and diplomatic service. He died at Hildene in Vermont.",
-      "notes": "Small historical example. Facts are summarized in new wording from the attached sources. Missing dates remain unknown in this dataset. It is not a complete genealogy.",
+      "notes": "Small historical example. Facts are summarized in new wording from the attached sources. Missing dates remain unknown in this dataset. It is not a complete genealogy. Hildene describes his final evening on 25 July and death during the night; the NPS date of 26 July is retained. Robert’s children and grandchildren can now be explored in the demo.",
       "profession": "Lawyer; businessman; secretary of war; diplomat",
       "role": "Eldest Lincoln son",
       "status": "Record-supported",
       "socialLinks": [],
       "sourceIds": [
         "nps-robert",
-        "family-bible"
+        "family-bible",
+        "hildene-family",
+        "robert-portrait-source"
       ],
-      "coverMediaId": "",
+      "coverMediaId": "robert-portrait",
       "version": 1,
       "updatedAt": "2026-12-13T00:00:00Z"
     },
@@ -186,11 +188,11 @@
     },
     {
       "id": "sarah-lincoln",
-      "name": "Sarah Lincoln",
+      "name": "Sarah Lincoln Grigsby",
       "birth": "1807-02-10",
-      "death": "",
+      "death": "1828-01-20",
       "place": "Kentucky; Indiana",
-      "bio": "Sarah was the older sister of Abraham Lincoln and a daughter of Thomas Lincoln and Nancy Hanks. Her birth appears in the National Park Service’s account of the family.",
+      "bio": "Abraham’s older sister married Aaron Grigsby on 2 August 1826. She and her infant died during childbirth on 20 January 1828.",
       "notes": "Small historical example. Facts are summarized in new wording from the attached sources. Missing dates remain unknown in this dataset. It is not a complete genealogy.",
       "profession": "",
       "role": "Lincoln family",
@@ -198,7 +200,8 @@
       "socialLinks": [],
       "sourceIds": [
         "nps-thomas",
-        "nps-nancy"
+        "nps-nancy",
+        "nps-sarah-grigsby"
       ],
       "coverMediaId": "",
       "version": 1,
@@ -261,6 +264,509 @@
       "coverMediaId": "",
       "version": 1,
       "updatedAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "samuel-lincoln",
+      "name": "Samuel “the Weaver” Lincoln",
+      "birth": "1622 (baptism; birth year uncertain)",
+      "death": "1690",
+      "place": "Norfolk, England; Hingham, Massachusetts",
+      "bio": "An apprentice weaver who emigrated to New England in 1637.",
+      "notes": "The 1909 genealogy gives baptism 24 August 1622, but shipping/death ages imply about 1619. Do not treat a baptism date as a proved birthday. It offers two possible vessels; neither is adopted.",
+      "role": "President Lincoln’s fourth great-grandfather",
+      "status": "Compiled genealogy",
+      "profession": "Weaver",
+      "socialLinks": [],
+      "sourceIds": [
+        "lincoln-ancestry-assessment",
+        "hingham-samuel",
+        "lincoln-ancestry-1909"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "martha-lincoln",
+      "name": "Martha Lincoln",
+      "birth": "",
+      "death": "1693",
+      "place": "Hingham, Massachusetts",
+      "bio": "Samuel’s wife and the mother of Mordecai.",
+      "notes": "Printed p.64 does not establish her maiden surname. No remembered or online maiden name has been adopted.",
+      "role": "Early American Lincoln ancestor",
+      "status": "Compiled genealogy",
+      "profession": "",
+      "socialLinks": [],
+      "sourceIds": [
+        "lincoln-ancestry-1909"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "mordecai-lincoln-i",
+      "name": "Mordecai Lincoln (the elder)",
+      "birth": "1657",
+      "death": "1727",
+      "place": "Hingham and Scituate, Massachusetts",
+      "bio": "Samuel’s son; father of the younger Mordecai.",
+      "notes": "Historical example. The cited account supports this placement; blanks are not guessed. This is a selective genealogy.",
+      "role": "President Lincoln’s third great-grandfather",
+      "status": "Compiled genealogy",
+      "profession": "Blacksmith; ironworks proprietor",
+      "socialLinks": [],
+      "sourceIds": [
+        "lincoln-ancestry-assessment",
+        "lincoln-ancestry-1909"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "sarah-jones-lincoln",
+      "name": "Sarah Jones Lincoln",
+      "birth": "",
+      "death": "",
+      "place": "Hull; Hingham; Scituate, Massachusetts",
+      "bio": "First wife of the elder Mordecai; mother of the younger Mordecai.",
+      "notes": "Printed pp.65 and 68 identify this relationship. Exact life dates are not supplied here.",
+      "role": "Lincoln paternal ancestor",
+      "status": "Compiled genealogy",
+      "profession": "",
+      "socialLinks": [],
+      "sourceIds": [
+        "lincoln-ancestry-1909"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "mordecai-lincoln-ii",
+      "name": "Mordecai Lincoln (the younger)",
+      "birth": "1686-04-24",
+      "death": "1736",
+      "place": "Massachusetts; New Jersey; Pennsylvania",
+      "bio": "Moved the family’s ironworking business south from New England.",
+      "notes": "Birth from printed p.68; death year and first marriage from p.70. His later marriage to a different Mary is not conflated with Hannah. No exact death day adopted.",
+      "role": "President Lincoln’s great-great-grandfather",
+      "status": "Compiled genealogy",
+      "profession": "Ironworker",
+      "socialLinks": [],
+      "sourceIds": [
+        "lincoln-ancestry-assessment",
+        "lincoln-ancestry-1909"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "hannah-salter-lincoln",
+      "name": "Hannah Salter Lincoln",
+      "birth": "",
+      "death": "",
+      "place": "Freehold, New Jersey; Pennsylvania",
+      "bio": "First wife of the younger Mordecai and mother of John.",
+      "notes": "Printed p.70 identifies her as daughter of Richard Salter and Sarah Bowne. No unsupported exact birth/death dates adopted.",
+      "role": "Lincoln paternal ancestor",
+      "status": "Compiled genealogy",
+      "profession": "",
+      "socialLinks": [],
+      "sourceIds": [
+        "lincoln-ancestry-assessment",
+        "lincoln-ancestry-1909"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "john-lincoln-virginia",
+      "name": "John “Virginia John” Lincoln",
+      "birth": "1716 (conflicts with 1711 in 1909 genealogy)",
+      "death": "",
+      "place": "Pennsylvania; Shenandoah Valley, Virginia",
+      "bio": "Son of Mordecai and Hannah; father of Captain Abraham.",
+      "notes": "The modern institutional interview gives 1716. Printed pp.72 and 76 of the 1909 genealogy give 3 May 1711. The conflict remains explicit. The older book calls his wife Rebecca without proving her maiden name; she is not assigned a maiden surname here.",
+      "role": "President Lincoln’s great-grandfather",
+      "status": "Compiled genealogy",
+      "profession": "Weaver; landowner",
+      "socialLinks": [],
+      "sourceIds": [
+        "lincoln-ancestry-assessment",
+        "lincoln-ancestry-1909"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "rebecca-lincoln",
+      "name": "Rebecca Lincoln",
+      "birth": "",
+      "death": "",
+      "place": "Pennsylvania; Virginia",
+      "bio": "John’s wife, named in the compiled American pedigree.",
+      "notes": "Printed pp.77–78 name Rebecca as mother of Abraham. The 1909 discussion does not prove a maiden name. No Flowers, Moore or Morris identity has been silently attached.",
+      "role": "Lincoln paternal ancestor",
+      "status": "Compiled genealogy",
+      "profession": "",
+      "socialLinks": [],
+      "sourceIds": [
+        "lincoln-ancestry-1909"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "captain-abraham-lincoln",
+      "name": "Captain Abraham Lincoln",
+      "birth": "",
+      "death": "",
+      "place": "Virginia; Kentucky",
+      "bio": "John’s son and Thomas’s father, distinct from the later president.",
+      "notes": "The old genealogy prints a 1739 birth while other accounts commonly use 1744. No exact birth date chosen. The modern institutional source identifies Bathsheba as Thomas’s mother; older assertions of Mary Shipley and a second marriage are not adopted as established links.",
+      "role": "President Lincoln’s paternal grandfather",
+      "status": "Compiled genealogy",
+      "profession": "Farmer; Virginia militia captain",
+      "socialLinks": [],
+      "sourceIds": [
+        "lincoln-ancestry-assessment",
+        "nps-thomas",
+        "lincoln-ancestry-1909"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "bathsheba-lincoln",
+      "name": "Bathsheba Lincoln",
+      "birth": "",
+      "death": "",
+      "place": "Virginia; Kentucky",
+      "bio": "Mother of Thomas and grandmother of President Lincoln.",
+      "notes": "The institutional assessment names Bathsheba. A maiden surname and exact life dates remain unassigned. The old genealogy’s proposed Herring identification is preserved only as an old claim in the source, not accepted here.",
+      "role": "President Lincoln’s paternal grandmother",
+      "status": "Compiled genealogy",
+      "profession": "",
+      "socialLinks": [],
+      "sourceIds": [
+        "lincoln-ancestry-assessment"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "mordecai-lincoln-uncle",
+      "name": "Mordecai Lincoln (Thomas’s brother)",
+      "birth": "",
+      "death": "",
+      "place": "Kentucky",
+      "bio": "Thomas Lincoln’s elder brother, named in the family account.",
+      "notes": "Historical example. The cited account supports this placement; blanks are not guessed. This is a selective genealogy.",
+      "role": "President Lincoln’s paternal uncle",
+      "status": "Compiled genealogy",
+      "profession": "",
+      "socialLinks": [],
+      "sourceIds": [
+        "lincoln-ancestry-assessment"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "mary-harlan-lincoln",
+      "name": "Mary Harlan Lincoln",
+      "birth": "1846",
+      "death": "1937",
+      "place": "Iowa; Chicago; Manchester, Vermont",
+      "bio": "Robert’s wife and mother of Mamie, Jack and Jessie.",
+      "notes": "Year ranges and parent/couple placements follow Hildene’s museum family tree and narrative. No exact day or month inferred. Marriage histories outside the documented parent couples remain incomplete.",
+      "role": "President Lincoln’s daughter-in-law",
+      "status": "Compiled genealogy",
+      "profession": "",
+      "socialLinks": [],
+      "sourceIds": [
+        "hildene-family"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "mary-mamie-lincoln",
+      "name": "Mary “Mamie” Lincoln Isham",
+      "birth": "1869",
+      "death": "1938",
+      "place": "Chicago; Manchester, Vermont",
+      "bio": "Robert and Mary’s eldest daughter; mother of Lincoln Isham.",
+      "notes": "Year ranges and parent/couple placements follow Hildene’s museum family tree and narrative. No exact day or month inferred. Marriage histories outside the documented parent couples remain incomplete.",
+      "role": "President Lincoln’s granddaughter",
+      "status": "Compiled genealogy",
+      "profession": "",
+      "socialLinks": [],
+      "sourceIds": [
+        "hildene-family"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "abraham-jack-lincoln",
+      "name": "Abraham “Jack” Lincoln II",
+      "birth": "1873",
+      "death": "1890",
+      "place": "Chicago; London",
+      "bio": "Robert and Mary’s son; his short life ended in 1890.",
+      "notes": "Year ranges and parent/couple placements follow Hildene’s museum family tree and narrative. No exact day or month inferred. Marriage histories outside the documented parent couples remain incomplete.",
+      "role": "President Lincoln’s grandson",
+      "status": "Compiled genealogy",
+      "profession": "",
+      "socialLinks": [],
+      "sourceIds": [
+        "hildene-family"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "jessie-lincoln",
+      "name": "Jessie Lincoln Beckwith Johnson Randolph",
+      "birth": "1875",
+      "death": "1948",
+      "place": "Iowa; Vermont",
+      "bio": "Robert and Mary’s daughter; mother of Peggy and Bud Beckwith.",
+      "notes": "Year ranges and parent/couple placements follow Hildene’s museum family tree and narrative. No exact day or month inferred. Marriage histories outside the documented parent couples remain incomplete.",
+      "role": "President Lincoln’s granddaughter",
+      "status": "Compiled genealogy",
+      "profession": "",
+      "socialLinks": [],
+      "sourceIds": [
+        "hildene-family"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "charles-isham",
+      "name": "Charles Isham",
+      "birth": "",
+      "death": "",
+      "place": "Manchester, Vermont",
+      "bio": "Mamie’s husband and Lincoln Isham’s father.",
+      "notes": "Year ranges and parent/couple placements follow Hildene’s museum family tree and narrative. No exact day or month inferred. Marriage histories outside the documented parent couples remain incomplete.",
+      "role": "Lincoln family by marriage",
+      "status": "Compiled genealogy",
+      "profession": "",
+      "socialLinks": [],
+      "sourceIds": [
+        "hildene-family"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "warren-beckwith",
+      "name": "Warren Beckwith",
+      "birth": "",
+      "death": "",
+      "place": "Iowa",
+      "bio": "Jessie’s first husband; father of Peggy and Bud.",
+      "notes": "Year ranges and parent/couple placements follow Hildene’s museum family tree and narrative. No exact day or month inferred. Marriage histories outside the documented parent couples remain incomplete.",
+      "role": "Lincoln family by marriage",
+      "status": "Compiled genealogy",
+      "profession": "",
+      "socialLinks": [],
+      "sourceIds": [
+        "hildene-family"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "lincoln-isham",
+      "name": "Lincoln “Linc” Isham",
+      "birth": "1892",
+      "death": "1971",
+      "place": "Manchester, Vermont",
+      "bio": "Son of Mamie Lincoln and Charles Isham.",
+      "notes": "Year ranges and parent/couple placements follow Hildene’s museum family tree and narrative. No exact day or month inferred. Marriage histories outside the documented parent couples remain incomplete.",
+      "role": "President Lincoln’s great-grandson",
+      "status": "Compiled genealogy",
+      "profession": "",
+      "socialLinks": [],
+      "sourceIds": [
+        "hildene-family"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "mary-peggy-beckwith",
+      "name": "Mary Lincoln “Peggy” Beckwith",
+      "birth": "1898",
+      "death": "1975",
+      "place": "Manchester, Vermont",
+      "bio": "Peggy made Hildene her home. The museum preserves evidence of her farming, flying, painting and photography.",
+      "notes": "Inherited Hildene in 1938 and lived there until 1975 according to its museum exhibit. The museum states she did not marry or have children.",
+      "role": "President Lincoln’s great-granddaughter",
+      "status": "Compiled genealogy",
+      "profession": "Farmer; artist; photographer",
+      "socialLinks": [],
+      "sourceIds": [
+        "hildene-family",
+        "hildene-peggy"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "robert-bud-beckwith",
+      "name": "Robert Lincoln “Bud” Beckwith",
+      "birth": "1904",
+      "death": "1985",
+      "place": "Vermont; Virginia",
+      "bio": "Jessie and Warren’s son, part of the last generation shown here.",
+      "notes": "Year ranges and parent/couple placements follow Hildene’s museum family tree and narrative. No exact day or month inferred. Marriage histories outside the documented parent couples remain incomplete.",
+      "role": "President Lincoln’s great-grandson",
+      "status": "Compiled genealogy",
+      "profession": "",
+      "socialLinks": [],
+      "sourceIds": [
+        "hildene-family"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "daniel-johnston",
+      "name": "Daniel Johnston",
+      "birth": "",
+      "death": "1816",
+      "place": "Kentucky; Indiana",
+      "bio": "Sarah Bush’s first husband and father of her Johnston children.",
+      "notes": "Historical example. The cited account supports this placement; blanks are not guessed. This is a selective genealogy.",
+      "role": "Lincoln blended household",
+      "status": "Compiled genealogy",
+      "profession": "",
+      "socialLinks": [],
+      "sourceIds": [
+        "nps-sarah"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "elizabeth-johnston",
+      "name": "Elizabeth Johnston",
+      "birth": "",
+      "death": "",
+      "place": "Kentucky; Indiana",
+      "bio": "Daughter from Sarah Bush Johnston’s first marriage.",
+      "notes": "Historical example. The cited account supports this placement; blanks are not guessed. This is a selective genealogy.",
+      "role": "Lincoln blended household",
+      "status": "Compiled genealogy",
+      "profession": "",
+      "socialLinks": [],
+      "sourceIds": [
+        "nps-sarah"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "john-d-johnston",
+      "name": "John D. Johnston",
+      "birth": "",
+      "death": "",
+      "place": "Kentucky; Indiana",
+      "bio": "Son from Sarah Bush Johnston’s first marriage.",
+      "notes": "Historical example. The cited account supports this placement; blanks are not guessed. This is a selective genealogy.",
+      "role": "Lincoln blended household",
+      "status": "Compiled genealogy",
+      "profession": "",
+      "socialLinks": [],
+      "sourceIds": [
+        "nps-sarah"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "matilda-johnston",
+      "name": "Matilda Johnston",
+      "birth": "",
+      "death": "",
+      "place": "Kentucky; Indiana",
+      "bio": "Daughter from Sarah Bush Johnston’s first marriage.",
+      "notes": "Historical example. The cited account supports this placement; blanks are not guessed. This is a selective genealogy.",
+      "role": "Lincoln blended household",
+      "status": "Compiled genealogy",
+      "profession": "",
+      "socialLinks": [],
+      "sourceIds": [
+        "nps-sarah"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "aaron-grigsby",
+      "name": "Aaron Grigsby",
+      "birth": "",
+      "death": "",
+      "place": "Spencer County, Indiana",
+      "bio": "Husband of Sarah Lincoln Grigsby.",
+      "notes": "Historical example. The cited account supports this placement; blanks are not guessed. This is a selective genealogy.",
+      "role": "President Lincoln’s brother-in-law",
+      "status": "Compiled genealogy",
+      "profession": "",
+      "socialLinks": [],
+      "sourceIds": [
+        "nps-sarah-grigsby"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "sarah-grigsby-infant",
+      "name": "Infant of Sarah Lincoln and Aaron Grigsby",
+      "birth": "1828",
+      "death": "1828",
+      "place": "Spencer County, Indiana",
+      "bio": "Sarah and her infant died during childbirth; the given name is not established here.",
+      "notes": "Historical example. The cited account supports this placement; blanks are not guessed. This is a selective genealogy.",
+      "role": "President Lincoln’s niece or nephew",
+      "status": "Compiled genealogy",
+      "profession": "",
+      "socialLinks": [],
+      "sourceIds": [
+        "nps-sarah-grigsby"
+      ],
+      "coverMediaId": "",
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
     }
   ],
   "relationships": [
@@ -449,6 +955,415 @@
       "version": 1,
       "marriageDate": "1819-12-02",
       "marriageNote": "National Park Service Sarah Bush Johnston biography."
+    },
+    {
+      "id": "parent-samuel-lincoln-mordecai-lincoln-i",
+      "type": "parent",
+      "fromId": "samuel-lincoln",
+      "toId": "mordecai-lincoln-i",
+      "note": "See linked institutional ancestry account and qualified 1909 genealogy. Exact dates and disputed maiden names are not inferred.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-martha-lincoln-mordecai-lincoln-i",
+      "type": "parent",
+      "fromId": "martha-lincoln",
+      "toId": "mordecai-lincoln-i",
+      "note": "See linked institutional ancestry account and qualified 1909 genealogy. Exact dates and disputed maiden names are not inferred.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-mordecai-lincoln-i-mordecai-lincoln-ii",
+      "type": "parent",
+      "fromId": "mordecai-lincoln-i",
+      "toId": "mordecai-lincoln-ii",
+      "note": "See linked institutional ancestry account and qualified 1909 genealogy. Exact dates and disputed maiden names are not inferred.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-sarah-jones-lincoln-mordecai-lincoln-ii",
+      "type": "parent",
+      "fromId": "sarah-jones-lincoln",
+      "toId": "mordecai-lincoln-ii",
+      "note": "See linked institutional ancestry account and qualified 1909 genealogy. Exact dates and disputed maiden names are not inferred.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-mordecai-lincoln-ii-john-lincoln-virginia",
+      "type": "parent",
+      "fromId": "mordecai-lincoln-ii",
+      "toId": "john-lincoln-virginia",
+      "note": "See linked institutional ancestry account and qualified 1909 genealogy. Exact dates and disputed maiden names are not inferred.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-hannah-salter-lincoln-john-lincoln-virginia",
+      "type": "parent",
+      "fromId": "hannah-salter-lincoln",
+      "toId": "john-lincoln-virginia",
+      "note": "See linked institutional ancestry account and qualified 1909 genealogy. Exact dates and disputed maiden names are not inferred.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-john-lincoln-virginia-captain-abraham-lincoln",
+      "type": "parent",
+      "fromId": "john-lincoln-virginia",
+      "toId": "captain-abraham-lincoln",
+      "note": "See linked institutional ancestry account and qualified 1909 genealogy. Exact dates and disputed maiden names are not inferred.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-rebecca-lincoln-captain-abraham-lincoln",
+      "type": "parent",
+      "fromId": "rebecca-lincoln",
+      "toId": "captain-abraham-lincoln",
+      "note": "See linked institutional ancestry account and qualified 1909 genealogy. Exact dates and disputed maiden names are not inferred.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-captain-abraham-lincoln-thomas-lincoln",
+      "type": "parent",
+      "fromId": "captain-abraham-lincoln",
+      "toId": "thomas-lincoln",
+      "note": "See linked institutional ancestry account and qualified 1909 genealogy. Exact dates and disputed maiden names are not inferred.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-bathsheba-lincoln-thomas-lincoln",
+      "type": "parent",
+      "fromId": "bathsheba-lincoln",
+      "toId": "thomas-lincoln",
+      "note": "See linked institutional ancestry account and qualified 1909 genealogy. Exact dates and disputed maiden names are not inferred.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-captain-abraham-lincoln-mordecai-lincoln-uncle",
+      "type": "parent",
+      "fromId": "captain-abraham-lincoln",
+      "toId": "mordecai-lincoln-uncle",
+      "note": "See linked institutional ancestry account and qualified 1909 genealogy. Exact dates and disputed maiden names are not inferred.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "partner-samuel-lincoln-martha-lincoln",
+      "type": "partner",
+      "fromId": "samuel-lincoln",
+      "toId": "martha-lincoln",
+      "note": "Compiled relationship; the specific date of marriage is not established in this example.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "partner-mordecai-lincoln-i-sarah-jones-lincoln",
+      "type": "partner",
+      "fromId": "mordecai-lincoln-i",
+      "toId": "sarah-jones-lincoln",
+      "note": "Compiled relationship; the specific date of marriage is not established in this example.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "partner-mordecai-lincoln-ii-hannah-salter-lincoln",
+      "type": "partner",
+      "fromId": "mordecai-lincoln-ii",
+      "toId": "hannah-salter-lincoln",
+      "note": "Compiled relationship; the specific date of marriage is not established in this example.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "partner-john-lincoln-virginia-rebecca-lincoln",
+      "type": "partner",
+      "fromId": "john-lincoln-virginia",
+      "toId": "rebecca-lincoln",
+      "note": "Compiled relationship; the specific date of marriage is not established in this example.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "partner-captain-abraham-lincoln-bathsheba-lincoln",
+      "type": "partner",
+      "fromId": "captain-abraham-lincoln",
+      "toId": "bathsheba-lincoln",
+      "note": "Compiled relationship; the specific date of marriage is not established in this example.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-robert-todd-lincoln-mary-mamie-lincoln",
+      "type": "parent",
+      "fromId": "robert-todd-lincoln",
+      "toId": "mary-mamie-lincoln",
+      "note": "Hildene museum family tree and family narrative.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-mary-harlan-lincoln-mary-mamie-lincoln",
+      "type": "parent",
+      "fromId": "mary-harlan-lincoln",
+      "toId": "mary-mamie-lincoln",
+      "note": "Hildene museum family tree and family narrative.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-robert-todd-lincoln-abraham-jack-lincoln",
+      "type": "parent",
+      "fromId": "robert-todd-lincoln",
+      "toId": "abraham-jack-lincoln",
+      "note": "Hildene museum family tree and family narrative.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-mary-harlan-lincoln-abraham-jack-lincoln",
+      "type": "parent",
+      "fromId": "mary-harlan-lincoln",
+      "toId": "abraham-jack-lincoln",
+      "note": "Hildene museum family tree and family narrative.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-robert-todd-lincoln-jessie-lincoln",
+      "type": "parent",
+      "fromId": "robert-todd-lincoln",
+      "toId": "jessie-lincoln",
+      "note": "Hildene museum family tree and family narrative.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-mary-harlan-lincoln-jessie-lincoln",
+      "type": "parent",
+      "fromId": "mary-harlan-lincoln",
+      "toId": "jessie-lincoln",
+      "note": "Hildene museum family tree and family narrative.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-mary-mamie-lincoln-lincoln-isham",
+      "type": "parent",
+      "fromId": "mary-mamie-lincoln",
+      "toId": "lincoln-isham",
+      "note": "Hildene museum family narrative identifies both parents.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-charles-isham-lincoln-isham",
+      "type": "parent",
+      "fromId": "charles-isham",
+      "toId": "lincoln-isham",
+      "note": "Hildene museum family narrative identifies both parents.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-jessie-lincoln-mary-peggy-beckwith",
+      "type": "parent",
+      "fromId": "jessie-lincoln",
+      "toId": "mary-peggy-beckwith",
+      "note": "Hildene museum family narrative identifies both parents.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-warren-beckwith-mary-peggy-beckwith",
+      "type": "parent",
+      "fromId": "warren-beckwith",
+      "toId": "mary-peggy-beckwith",
+      "note": "Hildene museum family narrative identifies both parents.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-jessie-lincoln-robert-bud-beckwith",
+      "type": "parent",
+      "fromId": "jessie-lincoln",
+      "toId": "robert-bud-beckwith",
+      "note": "Hildene museum family narrative identifies both parents.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-warren-beckwith-robert-bud-beckwith",
+      "type": "parent",
+      "fromId": "warren-beckwith",
+      "toId": "robert-bud-beckwith",
+      "note": "Hildene museum family narrative identifies both parents.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "partner-robert-todd-lincoln-mary-harlan-lincoln",
+      "type": "partner",
+      "fromId": "robert-todd-lincoln",
+      "toId": "mary-harlan-lincoln",
+      "note": "Hildene identifies the couple. Exact wedding date not added without an inspected original or fuller citation.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "partner-mary-mamie-lincoln-charles-isham",
+      "type": "partner",
+      "fromId": "mary-mamie-lincoln",
+      "toId": "charles-isham",
+      "note": "Hildene identifies the couple. Exact wedding date not added without an inspected original or fuller citation.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "partner-jessie-lincoln-warren-beckwith",
+      "type": "partner",
+      "fromId": "jessie-lincoln",
+      "toId": "warren-beckwith",
+      "note": "Hildene identifies the couple. Exact wedding date not added without an inspected original or fuller citation.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "partner-daniel-johnston-sarah-bush-lincoln",
+      "type": "partner",
+      "fromId": "daniel-johnston",
+      "toId": "sarah-bush-lincoln",
+      "note": "NPS biography gives first marriage in 1806; no exact day inferred.",
+      "status": "Compiled genealogy",
+      "version": 1,
+      "marriageDate": "1806",
+      "marriageNote": "NPS institutional biography; year only."
+    },
+    {
+      "id": "parent-daniel-johnston-elizabeth-johnston",
+      "type": "parent",
+      "fromId": "daniel-johnston",
+      "toId": "elizabeth-johnston",
+      "note": "NPS identifies the three children of Sarah’s first marriage.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-sarah-bush-lincoln-elizabeth-johnston",
+      "type": "parent",
+      "fromId": "sarah-bush-lincoln",
+      "toId": "elizabeth-johnston",
+      "note": "NPS identifies the three children of Sarah’s first marriage.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "step-parent-thomas-lincoln-elizabeth-johnston",
+      "type": "step-parent",
+      "fromId": "thomas-lincoln",
+      "toId": "elizabeth-johnston",
+      "note": "Thomas became stepfather after his 1819 marriage to Sarah Bush Johnston.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-daniel-johnston-john-d-johnston",
+      "type": "parent",
+      "fromId": "daniel-johnston",
+      "toId": "john-d-johnston",
+      "note": "NPS identifies the three children of Sarah’s first marriage.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-sarah-bush-lincoln-john-d-johnston",
+      "type": "parent",
+      "fromId": "sarah-bush-lincoln",
+      "toId": "john-d-johnston",
+      "note": "NPS identifies the three children of Sarah’s first marriage.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "step-parent-thomas-lincoln-john-d-johnston",
+      "type": "step-parent",
+      "fromId": "thomas-lincoln",
+      "toId": "john-d-johnston",
+      "note": "Thomas became stepfather after his 1819 marriage to Sarah Bush Johnston.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-daniel-johnston-matilda-johnston",
+      "type": "parent",
+      "fromId": "daniel-johnston",
+      "toId": "matilda-johnston",
+      "note": "NPS identifies the three children of Sarah’s first marriage.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-sarah-bush-lincoln-matilda-johnston",
+      "type": "parent",
+      "fromId": "sarah-bush-lincoln",
+      "toId": "matilda-johnston",
+      "note": "NPS identifies the three children of Sarah’s first marriage.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "step-parent-thomas-lincoln-matilda-johnston",
+      "type": "step-parent",
+      "fromId": "thomas-lincoln",
+      "toId": "matilda-johnston",
+      "note": "Thomas became stepfather after his 1819 marriage to Sarah Bush Johnston.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "step-parent-sarah-bush-lincoln-sarah-lincoln",
+      "type": "step-parent",
+      "fromId": "sarah-bush-lincoln",
+      "toId": "sarah-lincoln",
+      "note": "Sarah Bush Johnston was Sarah Lincoln’s stepmother after 1819.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "partner-sarah-lincoln-aaron-grigsby",
+      "type": "partner",
+      "fromId": "sarah-lincoln",
+      "toId": "aaron-grigsby",
+      "note": "NPS Sarah Lincoln Grigsby biography.",
+      "status": "Compiled genealogy",
+      "version": 1,
+      "marriageDate": "1826-08-02",
+      "marriageNote": "National Park Service biography."
+    },
+    {
+      "id": "parent-sarah-lincoln-sarah-grigsby-infant",
+      "type": "parent",
+      "fromId": "sarah-lincoln",
+      "toId": "sarah-grigsby-infant",
+      "note": "NPS account of Sarah and her infant’s death.",
+      "status": "Compiled genealogy",
+      "version": 1
+    },
+    {
+      "id": "parent-aaron-grigsby-sarah-grigsby-infant",
+      "type": "parent",
+      "fromId": "aaron-grigsby",
+      "toId": "sarah-grigsby-infant",
+      "note": "NPS account of Sarah and her infant’s death.",
+      "status": "Compiled genealogy",
+      "version": 1
     }
   ],
   "sources": [
@@ -563,6 +1478,70 @@
       "type": "Historic photograph",
       "notes": "Brady studio carte-de-visite. Library of Congress, ppmsca 19223 (recto). Repository states no known restrictions on publication. Historical image; software license does not change the image’s rights status.",
       "version": 1
+    },
+    {
+      "id": "lincoln-ancestry-assessment",
+      "title": "Lincoln ancestry and Thomas Lincoln — Friends of the Lincoln Collection",
+      "url": "https://www.friendsofthelincolncollection.org/lincoln-lore/an-assessment-of-thomas-lincoln/",
+      "type": "Historical institution account / compiled genealogy",
+      "notes": "Sara Gabbard interview with Daniel Cravens Taylor. The opening ancestry discussion connects Samuel, the two Mordecais, John, Captain Abraham and Thomas. Modern historical synthesis, not an original baptism or personal service file. Later discussion names Bathsheba as Thomas’s mother and Mordecai as his elder brother.",
+      "version": 1
+    },
+    {
+      "id": "hingham-samuel",
+      "title": "Samuel Lincoln Cottage — Hingham Historical Society",
+      "url": "https://hinghamhistorical.org/project/the-samuel-lincoln-cottage-ca-1650-or-ca-1740/",
+      "type": "Historical institution account / compiled genealogy",
+      "notes": "Identifies Samuel the Weaver, 1622–1690, as President Lincoln’s fourth great-grandfather. Competing house construction dates are not treated as personal vital dates.",
+      "version": 1
+    },
+    {
+      "id": "lincoln-ancestry-1909",
+      "title": "The Ancestry of Abraham Lincoln — Lea and Hutchinson, 1909",
+      "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/ancestryofabraha01leaj/ancestryofabraha01leaj.pdf",
+      "type": "Historical institution account / compiled genealogy",
+      "notes": "J. Henry Lea and J. R. Hutchinson, Houghton Mifflin, 1909. Printed pp. 63–65, 68, 70 and 76 inspected. This old compiled genealogy includes references to wills and deeds but also disputed or superseded dates. John’s birth is printed as 1711, versus 1716 in the modern institutional account. Samuel’s baptism in 1622 conflicts with ages implying about 1619. No exact voyage vessel is chosen: p.63 names alternatives. The preserved excerpt retains title page and selected original printed pages; it is not an original civil register.",
+      "version": 1
+    },
+    {
+      "id": "hildene-family",
+      "title": "The Lincoln family and descendant tree — Hildene",
+      "url": "https://hildene.org/pages/the-lincoln-family",
+      "type": "Historical institution account / compiled genealogy",
+      "notes": "Museum family tree supplies year ranges for Mary Harlan, Mamie, Jack, Jessie, Lincoln Isham, Peggy and Bud. Text identifies the Isham and Beckwith parent couples. Year-only dates remain year-only. Hildene’s narrative discusses Robert’s final evening on 25 July 1926 and death during the night; existing NPS date 26 July is retained with this qualification.",
+      "version": 1
+    },
+    {
+      "id": "hildene-peggy",
+      "title": "Remembering Peggy Lincoln Beckwith — Hildene",
+      "url": "https://hildene.org/pages/peggy-beckwith-exhibit",
+      "type": "Historical institution account / compiled genealogy",
+      "notes": "Museum exhibit discusses Peggy’s residence at Hildene from inheritance in 1938 to death in 1975, farming, photography, painting and flying. Exhibit images are not bundled or relicensed.",
+      "version": 1
+    },
+    {
+      "id": "hildene-history",
+      "title": "History and preservation of Hildene",
+      "url": "https://hildene.org/pages/our-history",
+      "type": "Historical institution account / compiled genealogy",
+      "notes": "Museum institutional history: Robert and Mary’s summer home, Peggy’s 1975 bequest and preservation by the Friends of Hildene in 1978. This does not establish an individual’s military service or birth date.",
+      "version": 1
+    },
+    {
+      "id": "nps-sarah-grigsby",
+      "title": "Sarah Lincoln Grigsby — National Park Service",
+      "url": "https://www.nps.gov/people/sarah-lincoln-grigsby.htm",
+      "type": "Historical institution account / compiled genealogy",
+      "notes": "Identifies Sarah’s parents, marriage to Aaron Grigsby on 2 August 1826, and death with her infant on 20 January 1828. The page says age twenty-one although its own exact birth/death dates imply twenty; use the dates without repeating the inconsistent age.",
+      "version": 1
+    },
+    {
+      "id": "robert-portrait-source",
+      "title": "Robert Todd Lincoln portrait — Library of Congress",
+      "url": "https://www.loc.gov/item/2004678575/",
+      "type": "Historic photograph",
+      "notes": "Circa 1880 portrait. Library of Congress, digital ID cph.3c26423. Repository rights advisory: no known restrictions on publication.",
+      "version": 1
     }
   ],
   "media": [
@@ -593,6 +1572,37 @@
       "caption": "Brady studio carte-de-visite. Library of Congress, ppmsca 19223 (recto). https://www.loc.gov/pictures/item/2008680394/ No known restrictions on publication. Downloaded 13 December 2026; original repository JPEG preserved.",
       "version": 1,
       "createdAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "lincoln-ancestry-book",
+      "filename": "lincoln-ancestry-1909-excerpt.pdf",
+      "title": "1909 printed Lincoln genealogy — selected original pages",
+      "kind": "document",
+      "date": "1909",
+      "personIds": [
+        "samuel-lincoln",
+        "martha-lincoln",
+        "mordecai-lincoln-i",
+        "sarah-jones-lincoln",
+        "mordecai-lincoln-ii",
+        "hannah-salter-lincoln",
+        "john-lincoln-virginia"
+      ],
+      "caption": "J. Henry Lea and J. R. Hutchinson, The Ancestry of Abraham Lincoln (Boston and New York: Houghton Mifflin, 1909). Library of Congress digitization. Title page and printed pp.63, 64, 65, 68, 70, 76. Public domain in the United States. Original printed pages preserved in this excerpt; a compiled genealogy, not original vital records. John’s 1711 birth conflicts with 1716 in the modern institutional account. Samuel’s baptism year and inferred birth year disagree. https://tile.loc.gov/storage-services/public/gdcmassbookdig/ancestryofabraha01leaj/ancestryofabraha01leaj.pdf",
+      "version": 1,
+      "createdAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "robert-portrait",
+      "filename": "robert-lincoln.jpg",
+      "kind": "photo",
+      "title": "Robert Todd Lincoln — portrait circa 1880",
+      "date": "circa 1880",
+      "personIds": [
+        "robert-todd-lincoln"
+      ],
+      "caption": "Library of Congress Prints and Photographs Division, cph.3c26423, circa 1880. No known restrictions on publication. https://www.loc.gov/item/2004678575/ Original repository JPEG preserved.",
+      "version": 1
     }
   ],
   "documents": [],
@@ -643,6 +1653,94 @@
       ],
       "version": 1,
       "updatedAt": "2026-12-13T00:00:00Z"
+    },
+    {
+      "id": "samuel-atlantic",
+      "title": "A weaver crosses the Atlantic",
+      "branch": "Lincoln",
+      "period": "1637",
+      "origin": "Norfolk, England",
+      "destination": "Hingham, Massachusetts",
+      "status": "Compiled genealogy",
+      "summary": "Samuel’s emigration begins the American line displayed here.",
+      "story": "Samuel emigrated as an apprentice weaver in 1637 and settled in Massachusetts. The preserved 1909 pedigree gives alternative ships, so this archive does not choose a vessel.",
+      "nameHistory": "Repeated names can hide different people: the two early Mordecais and the later uncle Mordecai have separate profiles.",
+      "questions": "Find the shipping-list entry and compare age and vessel headings with the compiled account.",
+      "personIds": [
+        "samuel-lincoln",
+        "martha-lincoln",
+        "mordecai-lincoln-i"
+      ],
+      "sourceIds": [
+        "lincoln-ancestry-assessment",
+        "lincoln-ancestry-1909",
+        "hingham-samuel"
+      ],
+      "mediaIds": [
+        "lincoln-ancestry-book"
+      ],
+      "events": [
+        {
+          "date": "1637",
+          "title": "Arrival in New England",
+          "detail": "Immigration year supported by the institutional account and compiled pedigree.",
+          "evidence": "Institutional account; original manifest not reproduced"
+        }
+      ],
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
+    },
+    {
+      "id": "hildene-generations",
+      "title": "From Springfield to Hildene",
+      "branch": "Lincoln–Isham–Beckwith",
+      "period": "1869–1985",
+      "origin": "Illinois and Iowa",
+      "destination": "Manchester, Vermont",
+      "status": "Institutional history",
+      "summary": "Follow Robert’s children and the three great-grandchildren shown here.",
+      "story": "Hildene became a gathering place for the Isham and Beckwith households. Peggy later lived there year-round. The museum’s history follows the estate into preservation after her death.",
+      "nameHistory": "The descendant branches carry the surnames Isham and Beckwith through marriage. A changed surname does not erase a documented parent-child link.",
+      "questions": "This example is selective. Consult the museum collections before completing later marriage histories.",
+      "personIds": [
+        "robert-todd-lincoln",
+        "mary-harlan-lincoln",
+        "mary-mamie-lincoln",
+        "jessie-lincoln",
+        "lincoln-isham",
+        "mary-peggy-beckwith",
+        "robert-bud-beckwith"
+      ],
+      "sourceIds": [
+        "hildene-family",
+        "hildene-history",
+        "hildene-peggy"
+      ],
+      "mediaIds": [
+        "robert-portrait"
+      ],
+      "events": [
+        {
+          "date": "1938",
+          "title": "Peggy inherits Hildene",
+          "detail": "The museum exhibit dates the inheritance to 1938.",
+          "evidence": "Hildene Peggy exhibit"
+        },
+        {
+          "date": "1975",
+          "title": "A home becomes a legacy",
+          "detail": "Peggy died; the estate entered its next chapter.",
+          "evidence": "Hildene institutional history"
+        },
+        {
+          "date": "1978",
+          "title": "Preservation",
+          "detail": "The Friends of Hildene took ownership.",
+          "evidence": "Hildene institutional history"
+        }
+      ],
+      "version": 1,
+      "updatedAt": "2026-12-14T04:00:00Z"
     }
   ],
   "military": [

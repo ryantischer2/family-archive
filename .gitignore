@@ -11,3 +11,4 @@ family-access.json
 *.tar.gz
 *.zip
 .DS_Store
+build/

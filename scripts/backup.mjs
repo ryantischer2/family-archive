@@ -29,5 +29,5 @@ copy.close();
 const files=[];
 function walk(dir){for(const entry of readdirSync(dir,{withFileTypes:true})){const file=path.join(dir,entry.name);if(entry.isSymbolicLink())throw Error('Unexpected symlink in backup.');if(entry.isDirectory())walk(file);else files.push({path:path.relative(target,file).split(path.sep).join('/'),bytes:statSync(file).size,sha256:createHash('sha256').update(readFileSync(file)).digest('hex')});}}
 walk(path.join(target,'data'));
-writeFileSync(path.join(target,'manifest.json'),JSON.stringify({createdAt:new Date().toISOString(),softwareVersion:'1.0.0',integrity:'ok',counts,files},null,2),{mode:0o600});
+writeFileSync(path.join(target,'manifest.json'),JSON.stringify({createdAt:new Date().toISOString(),softwareVersion:JSON.parse(readFileSync(path.join(root,'package.json'),'utf8')).version,integrity:'ok',counts,files},null,2),{mode:0o600});
 console.log(JSON.stringify({backup:target,integrity:'ok',counts,files:files.length,bytes:files.reduce((n,f)=>n+f.bytes,0)},null,2));

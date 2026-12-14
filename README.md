@@ -1,6 +1,6 @@
 # Family Archive
 
-A family tree with stories, photographs, videos, source citations and an audit trail. Self-host it with Node.js and SQLite; browse the historical Lincoln example on GitHub Pages.
+A family tree with stories, photographs, videos, source citations and an audit trail. Deploy separate frontend and backend containers, or self-host it with Node.js and SQLite; browse the historical Lincoln example on GitHub Pages.
 
 **[Try the Lincoln demo](https://ryantischer2.github.io/family-archive/)** · **[API reference](https://ryantischer2.github.io/family-archive/api/docs/)** · [MIT license](LICENSE)
 
@@ -38,6 +38,16 @@ The self-hosted app has **public reads**, including records, media, document inb
 
 Document processing is a manual/API review workflow. This software does not include an AI service, genealogical verification, nightly processing scheduler or third-party research subscriptions. HEIC and some video codecs are preserved but may need conversion for browser playback.
 
+## Containers and architecture
+
+```sh
+docker compose up --build -d --wait
+```
+
+Open `http://127.0.0.1:8080`. The Nginx frontend and Node.js API run in separate containers. Only the backend mounts the persistent data volume; the frontend proxies API and media requests on the same origin. See the [container guide](docs/containers.md) for first-family setup, credentials, backups, updates and restore. The one-process `npm start` option remains supported.
+
+The default database remains SQLite. [The architecture decision](docs/architecture.md) compares PostgreSQL and Neo4j and explains when a migration would help. Graph traversal and persistence now live in separate backend modules.
+
 ## API
 
 On your server, visit `/api/docs` and `/api/openapi.json`. Reads are public. Writes need a family session or `Authorization: Bearer <owner token>`.
@@ -57,7 +67,7 @@ The local client loads `data/family-access.json` for localhost:4080. Elsewhere s
 
 ## GitHub Pages example
 
-Pages serves a **read-only static demo**, not the SQLite server. The small Lincoln tree includes 13 deceased historical people, cited family facts, two Library of Congress portraits, migration and military stories. It is selective, not a complete or independently certified genealogy. [Sources and image rights](examples/lincoln/ATTRIBUTION.md) accompany the example. The audit entry is explicitly an example publication event, not a historical record.
+Pages serves a **read-only static demo**, not the SQLite server. The expanded Lincoln tree includes 39 deceased historical people across ten generations, from Samuel’s 1637 immigration to the Isham and Beckwith descendants in 1985. It includes cited family facts, three Library of Congress portraits, a preserved 1909 genealogy excerpt, blended households, migration and military stories. It is selective, not a complete or independently certified genealogy. [Sources and image rights](examples/lincoln/ATTRIBUTION.md) accompany the example. The audit entry is explicitly an example publication event, not a historical record.
 
 ```sh
 npm test
@@ -81,4 +91,4 @@ To restore, stop the destination server, preserve its existing data, place the s
 
 ## Development and contributions
 
-Run `npm test` before proposing changes. Tests use temporary archives. See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). Software is MIT licensed; your family data remains yours, and historical assets retain their separate rights notices.
+Run `npm test` before proposing changes. `npm run test:containers` exercises a disposable two-container deployment when Docker is available. Tests use temporary archives. See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). Software is MIT licensed; your family data remains yours, and historical assets retain their separate rights notices.

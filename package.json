@@ -1,6 +1,6 @@
 {
   "name": "family-archive",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A self-hosted family tree, memories and genealogy archive with a versioned API and public audit log.",
   "type": "module",
   "license": "MIT",
@@ -12,7 +12,12 @@
     "demo:serve": "node scripts/serve-demo.mjs",
     "setup": "node scripts/setup-family.mjs",
     "api": "node scripts/family-api.mjs",
-    "backup": "node scripts/backup.mjs"
+    "backup": "node scripts/backup.mjs",
+    "frontend:build": "node frontend/build.mjs",
+    "backend:start": "API_ONLY=true node backend/server.mjs",
+    "containers:up": "docker compose up --build -d --wait",
+    "containers:down": "docker compose down",
+    "test:containers": "node scripts/test-containers.mjs"
   },
   "engines": {
     "node": ">=24"

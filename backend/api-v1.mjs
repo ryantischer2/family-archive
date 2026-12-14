@@ -1,6 +1,9 @@
+import{familySubgraph}from'./family-graph.mjs';
+import{readFileSync}from'node:fs';
+const softwareVersion=JSON.parse(readFileSync(new URL('../package.json',import.meta.url),'utf8')).version;
 import {randomUUID} from 'node:crypto';
 import {normalizeSocialLinks} from './profile-fields.mjs';
-import {buildFamilyDates} from './public/family-dates-model.js';
+import {buildFamilyDates} from '../shared/family-dates-model.js';
 // Versioned, script-friendly routes. Legacy routes remain available to the website.
 export async function handleApiV1(req,res,url,ctx){
  const {get,all,put,json,body,error,updatePerson,transaction,validateRelationship}=ctx;
@@ -42,8 +45,8 @@ export async function handleApiV1(req,res,url,ctx){
  };
  const mediaItem=item=>({...versioned(item),url:`/media/${encodeURIComponent(item.filename)}`,downloadUrl:`/media/${encodeURIComponent(item.filename)}?download`});
  if(route==='/dates'&&method==='GET')return send({...buildFamilyDates({people:all('people'),relationships:all('relationships')}),asOf:new Date().toISOString()});
- if(route==='/'&&method==='GET')return send({name:'Family Archive API',version:'1.0.0',basePath:base,docs:'/api/docs',openapi:'/api/openapi.json',resources:['people','relationships','sources','media','documents','journeys','military','library','audit','dates','document-inbox'],writePolicy:'Public reads; writes require a family-code session or private API token and are audited. PATCH requires the current version. POST creates new records and is not automatically retried.'});
- if(route==='/health'&&method==='GET')return send({ok:true,version:'1.0.0',counts:Object.fromEntries(['people','relationships','sources','media','documents','journeys','military','documentInbox'].map(kind=>[kind,all(kind).length]))});
+ if(route==='/'&&method==='GET')return send({name:'Family Archive API',version:softwareVersion,basePath:base,docs:'/api/docs',openapi:'/api/openapi.json',resources:['people','relationships','sources','media','documents','journeys','military','library','audit','dates','document-inbox'],writePolicy:'Public reads; writes require a family-code session or private API token and are audited. PATCH requires the current version. POST creates new records and is not automatically retried.'});
+ if(route==='/health'&&method==='GET')return send({ok:true,version:softwareVersion,counts:Object.fromEntries(['people','relationships','sources','media','documents','journeys','military','documentInbox'].map(kind=>[kind,all(kind).length]))});
  if(route==='/people'&&method==='GET'){
   let items=all('people').map(versioned).sort((a,b)=>a.name.localeCompare(b.name));
   if(url.searchParams.has('status'))items=items.filter(p=>p.status===url.searchParams.get('status'));
@@ -63,10 +66,8 @@ export async function handleApiV1(req,res,url,ctx){
   if(section==='family'){const parentIds=new Set(relationships.filter(r=>r.type==='parent'&&r.toId===p.id).map(r=>r.fromId));const siblingIds=new Set(relationships.filter(r=>r.type==='parent'&&parentIds.has(r.fromId)&&r.toId!==p.id).map(r=>r.toId));const rels=relationships.filter(r=>r.fromId===p.id||r.toId===p.id).map(versioned);return send({person:p,siblings:[...siblingIds].map(id=>byId.get(id)),parents:rels.filter(r=>r.type==='parent'&&r.toId===p.id).map(r=>byId.get(r.fromId)),children:rels.filter(r=>r.type==='parent'&&r.fromId===p.id).map(r=>byId.get(r.toId)),partners:rels.filter(r=>r.type==='partner').map(r=>byId.get(r.fromId===p.id?r.toId:r.fromId)),relatives:rels.filter(r=>!['parent','partner'].includes(r.type)).map(r=>({person:byId.get(r.fromId===p.id?r.toId:r.fromId),relationship:r})),relationships:rels});}
   const direction=url.searchParams.get('direction')||'ancestors',rawDepth=url.searchParams.get('depth')||'3';
   if(!['ancestors','descendants'].includes(direction))fail('direction must be ancestors or descendants.');
-  if(!/^[0-8]$/.test(rawDepth))fail('depth must be an integer from 0 to 8.');
-  const depth=Number(rawDepth),ids=new Set([p.id]),rels=new Map();let frontier=[p.id],truncated=false;
-  for(let level=0;level<depth&&frontier.length;level++){const next=[];for(const id of frontier){for(const r of relationships.filter(r=>r.type==='parent'&&(direction==='ancestors'?r.toId===id:r.fromId===id))){const other=direction==='ancestors'?r.fromId:r.toId;if(!ids.has(other)){if(ids.size>=1000){truncated=true;continue;}ids.add(other);next.push(other);}rels.set(r.id,versioned(r));}}frontier=next;}
-  return send({rootId:p.id,direction,depth,people:[...ids].map(id=>byId.get(id)),relationships:[...rels.values()],truncated});
+  if(!/^(?:[0-9]|1[0-9]|20)$/.test(rawDepth))fail('depth must be an integer from 0 to 20.');
+  return send(familySubgraph({rootId:p.id,people,relationships,direction,depth:Number(rawDepth)}));
  }
  if(personRoute&&!personRoute[2]&&method==='PATCH'){
   const old=required('people',personRoute[1]),input=plain(await body(req));validatePerson(input);input.version=checkVersion(input,old);return send(updatePerson(input,old.id));

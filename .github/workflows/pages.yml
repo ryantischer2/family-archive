@@ -27,7 +27,7 @@ jobs:
           path: dist
   deploy:
     if: github.event_name != 'pull_request'
-    needs: build
+    needs: [build, containers]
     runs-on: ubuntu-latest
     permissions:
       pages: write
@@ -38,3 +38,12 @@ jobs:
     steps:
       - uses: actions/deploy-pages@v4
         id: deployment
+
+  containers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm run test:containers

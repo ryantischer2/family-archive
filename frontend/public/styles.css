@@ -93,3 +93,10 @@
 }
 
 .demo-banner{display:flex;gap:12px;flex-wrap:wrap;padding:16px 20px;margin-top:20px;border:1px solid #c9d8cd;border-radius:8px;background:#e5efe6;font-size:14px;line-height:1.7}.demo-banner span{color:#466455}.demo-label{font-size:14px;color:#567066}.profile-content{overflow-wrap:anywhere}@media(max-width:650px){.demo-banner{margin-top:12px;padding:14px}.editor-status .demo-label{display:none}}
+
+/* Scroll the entire person card at every breakpoint, including enlarged text. */
+.profile{display:block;overflow-y:auto;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;scrollbar-width:auto;scrollbar-color:#9bb7a7 transparent}
+.profile .profile-content{overflow:visible;overflow-wrap:anywhere;flex:none;min-height:0}
+.profile .profile-tabs{position:sticky;top:0;background:#fff;z-index:2}
+
+.featured-branches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 24px}.featured-branches button{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px;text-align:left}.featured-branches button:hover{background:var(--mint);border-color:#9bb7a7}.featured-branches strong{display:block;font:22px/1.2 var(--serif);margin-bottom:8px}.featured-branches span{font-size:13px;color:var(--muted);line-height:1.5}@media(max-width:760px){.featured-branches{grid-template-columns:1fr}.featured-branches button{padding:14px}.featured-branches strong{font-size:21px}}

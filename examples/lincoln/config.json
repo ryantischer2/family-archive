@@ -1,7 +1,7 @@
 {
   "title": "The Lincoln Family Archive",
   "brand": "LINCOLN",
-  "description": "An open source family-history archive, illustrated with a small, sourced Lincoln family example. This is a teaching collection, not an exhaustive genealogy.",
+  "description": "A sourced historical example spanning ten generations, from seventeenth-century immigration to the Isham and Beckwith descendants.",
   "homePersonIds": [
     "robert-todd-lincoln",
     "edward-baker-lincoln",
@@ -29,7 +29,37 @@
       "This small example preserves known relationships and leaves unsupported dates blank. Add your own research and sources in a self-hosted archive.",
       "robert-todd-lincoln",
       "Research note"
+    ],
+    [
+      "Old books can disagree",
+      "John’s birth year differs between the 1909 pedigree and a modern institutional account. The conflict stays visible instead of being silently resolved.",
+      "john-lincoln-virginia",
+      "Open question"
     ]
   ],
-  "journeyHeroMediaId": "lincoln-portrait"
+  "journeyHeroMediaId": "lincoln-portrait",
+  "defaultDepth": 3,
+  "featuredBranches": [
+    {
+      "personId": "samuel-lincoln",
+      "label": "Begin in 1637",
+      "description": "Samuel’s descendants · ten generations to explore",
+      "direction": "descendants",
+      "depth": 3
+    },
+    {
+      "personId": "abraham-lincoln",
+      "label": "Meet the president’s family",
+      "description": "Children, grandchildren and great-grandchildren",
+      "direction": "descendants",
+      "depth": 3
+    },
+    {
+      "personId": "robert-bud-beckwith",
+      "label": "Travel back from 1985",
+      "description": "Trace Bud’s ancestors to the early American line",
+      "direction": "ancestors",
+      "depth": 4
+    }
+  ]
 }

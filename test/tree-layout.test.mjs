@@ -1,5 +1,5 @@
 import test from 'node:test';import assert from 'node:assert/strict';
-import {buildTreeLayout} from '../public/tree-layout.js';
+import {buildTreeLayout} from '../frontend/public/tree-layout.js';
 test('expansion reaches distant ancestors and terminates with cycles and shared parents',()=>{
  const people=Array.from({length:10},(_,i)=>({id:'p'+i}));
  const relationships=people.slice(1).map((p,i)=>({fromId:p.id,toId:'p'+i,type:'parent'}));

@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {annualDate,nextOccurrence,buildFamilyDates,relationshipWeddingDate} from '../public/family-dates-model.js';
+import {annualDate,nextOccurrence,buildFamilyDates,relationshipWeddingDate} from '../shared/family-dates-model.js';
 test('calendar dates handle archive formats without inventing days or resolving conflicts',()=>{
  for(const raw of ['1915-09-02','September 2, 1915','2 September 1915 (family list)','09/02/1915'])assert.equal(annualDate(raw).month,9);
  assert.equal(annualDate('June 12').day,12);assert.equal(annualDate('2000-06-12').year,2000);

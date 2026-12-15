@@ -45,8 +45,8 @@ export async function handleApiV1(req,res,url,ctx){
  };
  const mediaItem=item=>({...versioned(item),url:`/media/${encodeURIComponent(item.filename)}`,downloadUrl:`/media/${encodeURIComponent(item.filename)}?download`});
  if(route==='/dates'&&method==='GET')return send({...buildFamilyDates({people:all('people'),relationships:all('relationships')}),asOf:new Date().toISOString()});
- if(route==='/'&&method==='GET')return send({name:'Family Archive API',version:softwareVersion,basePath:base,docs:'/api/docs',openapi:'/api/openapi.json',resources:['people','relationships','sources','media','documents','journeys','military','library','audit','dates','document-inbox'],writePolicy:'Public reads; writes require a family-code session or private API token and are audited. PATCH requires the current version. POST creates new records and is not automatically retried.'});
- if(route==='/health'&&method==='GET')return send({ok:true,version:softwareVersion,counts:Object.fromEntries(['people','relationships','sources','media','documents','journeys','military','documentInbox'].map(kind=>[kind,all(kind).length]))});
+ if(route==='/'&&method==='GET')return send({name:'Family Archive API',version:softwareVersion,basePath:base,docs:'/api/docs',openapi:'/api/openapi.json',resources:['people','relationships','sources','media','documents','journeys','military','library','audit','dates','document-inbox','research-leads','research-runs','research-plan','research-stats'],writePolicy:'Public reads; writes require a family-code session or private API token and are audited. PATCH requires the current version. POST creates new records and is not automatically retried.'});
+ if(route==='/health'&&method==='GET')return send({ok:true,version:softwareVersion,counts:Object.fromEntries(['people','relationships','sources','media','documents','journeys','military','documentInbox','researchLeads','researchRuns'].map(kind=>[kind,all(kind).length]))});
  if(route==='/people'&&method==='GET'){
   let items=all('people').map(versioned).sort((a,b)=>a.name.localeCompare(b.name));
   if(url.searchParams.has('status'))items=items.filter(p=>p.status===url.searchParams.get('status'));
@@ -171,7 +171,7 @@ export async function handleApiV1(req,res,url,ctx){
   fail('API endpoint or HTTP method not found.',404);
  }
  if(route==='/library'&&method==='GET')return list(ctx.library(),['text']);
- if(route==='/export'&&method==='GET'){res.setHeader('Content-Disposition','attachment; filename="family-archive-export.json"');return send({exportedAt:new Date().toISOString(),people:all('people').map(versioned),relationships:all('relationships').map(versioned),sources:all('sources').map(versioned),media:all('media').map(mediaItem),documents:all('documents'),documentInbox:all('documentInbox'),journeys:all('journeys').map(versioned),military:all('military').map(versioned)});}
+ if(route==='/export'&&method==='GET'){res.setHeader('Content-Disposition','attachment; filename="family-archive-export.json"');return send({exportedAt:new Date().toISOString(),people:all('people').map(versioned),relationships:all('relationships').map(versioned),sources:all('sources').map(versioned),media:all('media').map(mediaItem),documents:all('documents'),documentInbox:all('documentInbox'),researchLeads:all('researchLeads'),researchRuns:all('researchRuns'),journeys:all('journeys').map(versioned),military:all('military').map(versioned)});}
  // Reuse the website's established create/upload implementation, with stricter
  // machine-facing input validation. The request body is read only once.
  if(method==='POST'&&['/people','/relationships','/sources','/media'].includes(route)){

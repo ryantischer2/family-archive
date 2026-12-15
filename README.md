@@ -92,3 +92,7 @@ To restore, stop the destination server, preserve its existing data, place the s
 ## Development and contributions
 
 Run `npm test` before proposing changes. `npm run test:containers` exercises a disposable two-container deployment when Docker is available. Tests use temporary archives. See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). Software is MIT licensed; your family data remains yours, and historical assets retain their separate rights notices.
+
+## Research loop
+
+The Research queue keeps questions, prior searches, citations, blockers and follow-up leads. A bounded cycle balances family sides and preserves failed-search scope. Install the included `family-tree-research` Codex skill to drive the AI research workflow. See [research loop](docs/research-loop.md). Version 1.2 also includes the interactive family map.

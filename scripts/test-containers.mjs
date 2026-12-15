@@ -16,7 +16,7 @@ try{
  compose(['up','--build','-d','--wait','--wait-timeout','120']);
  const config=await(await fetch(base+'/archive-config.json')).json();assert.equal(config.demo,false);
  const health=await(await fetch(base+'/api/v1/health')).json();assert.equal(health.counts.people,seed.people.length);
- for(const file of ['/','/app.js','/family-dates-model.js','/api/docs/','/api/openapi.json','/media/abraham-lincoln.jpg'])assert.equal((await fetch(base+file)).status,200,file);
+ for(const file of ['/','/app.js','/research-queue.js','/research-queue.css','/family-map.js','/family-dates-model.js','/api/docs/','/api/openapi.json','/media/abraham-lincoln.jpg'])assert.equal((await fetch(base+file)).status,200,file);
  assert.equal((await fetch(base+'/api/v1/people',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:'Unauthorized'})})).status,401);
  const access=JSON.parse(compose(['exec','-T','backend','node','-e',"process.stdout.write(require('fs').readFileSync('/data/family-access.json','utf8'))"],{capture:true}));
  const login=await fetch(base+'/api/session',{method:'POST',headers:{'Content-Type':'application/json',Origin:base},body:JSON.stringify({code:access.familyCode,personId:'abraham-lincoln'})});
@@ -25,6 +25,10 @@ try{
  const created=await write('/api/v1/people','POST',{name:'Container verification relative'});assert.equal(created.status,201,await created.clone().text());const child=(await created.json()).person;
  const patch=await write('/api/v1/people/'+child.id,'PATCH',{version:child.version,profession:'Container test'});assert.equal(patch.status,200);
  assert.equal((await write('/api/v1/people/'+child.id,'PATCH',{version:child.version,profession:'Stale'})).status,409);
+ const leadResponse=await write('/api/v1/research-leads','POST',{question:'Which original supports this synthetic relationship?',personIds:[child.id],nextRecord:'Synthetic original register',side:'Example branch'});assert.equal(leadResponse.status,201,await leadResponse.clone().text());const lead=await leadResponse.json();
+ assert.equal((await(await fetch(base+'/api/v1/research-plan')).json()).items[0].id,lead.id);
+ const claim=await write('/api/v1/research-leads/'+lead.id,'PATCH',{version:lead.version,status:'in-progress'});assert.equal(claim.status,200);
+ assert.equal((await write('/api/v1/research-leads/'+lead.id,'PATCH',{version:lead.version,status:'in-progress'})).status,409);
  const photo=readFileSync(new URL('../examples/lincoln/media/abraham-lincoln.jpg',import.meta.url));
  const upload=await fetch(base+'/api/v1/media?'+new URLSearchParams({personId:child.id,name:'test.jpg'}),{method:'POST',headers:{Cookie:cookie,Origin:base,'Content-Type':'application/octet-stream'},body:photo});assert.equal(upload.status,201);const media=await upload.json();
  assert.deepEqual(Buffer.from(await(await fetch(base+'/media/'+media.filename)).arrayBuffer()),photo);

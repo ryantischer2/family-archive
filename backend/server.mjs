@@ -9,6 +9,7 @@ import { randomUUID } from 'node:crypto';
 import { handleApiV1 } from './api-v1.mjs';
 import { openapi } from './openapi.mjs';
 import {createDocumentInbox} from './document-inbox.mjs';
+import {createResearchQueue} from './research-queue.mjs';
 import {createCollaboration,requestContext} from './collaboration.mjs';
 import {normalizeSocialLinks,normalizeProfession,marriageFields} from './profile-fields.mjs';
 
@@ -58,16 +59,18 @@ function file(req,res,filePath,downloadName){
 }
 collaboration=createCollaboration({db,dataDir,get,all,json,body,error});
 const documentInbox=createDocumentInbox({dataDir,get,all,put,json,body,error});
+const researchQueue=createResearchQueue({get,all,put,transaction,json,body,error});
 export const server=http.createServer((req,res)=>requestContext.run({actor:null,request:req},async()=>{
  res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('Referrer-Policy','same-origin');res.setHeader('X-Frame-Options','SAMEORIGIN');
  res.setHeader('Link','</api/openapi.json>; rel="service-desc"; type="application/vnd.oai.openapi+json", </api/docs>; rel="service-doc"');
- res.setHeader('Content-Security-Policy',"default-src 'self'; img-src 'self' blob: data:; media-src 'self' blob:; style-src 'self'; script-src 'self'; connect-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'");
+ res.setHeader('Content-Security-Policy',"default-src 'self'; img-src 'self' blob: data: https://tile.openstreetmap.org; media-src 'self' blob:; style-src 'self'; script-src 'self'; connect-src 'self'; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'");
  try {
   const url=new URL(req.url,'http://localhost');
   if(!['GET','HEAD'].includes(req.method)) {const origin=req.headers.origin;if(origin&&new URL(origin).host!==req.headers.host)throw error('Open the archive directly to make changes.',403);if(req.headers['sec-fetch-site']==='cross-site')throw error('Open the archive directly to make changes.',403);}
   if(await collaboration.handle(req,res,url))return;
   if(!['GET','HEAD'].includes(req.method))collaboration.authorize(req);
   if(await documentInbox.handle(req,res,url))return;
+  if(await researchQueue.handle(req,res,url))return;
   if(url.pathname==='/archive-config.json'&&req.method==='GET')return json(res,200,archiveConfig());
   if(url.pathname==='/api/openapi.json'&&req.method==='GET')return json(res,200,openapi);
   if(!apiOnly&&(url.pathname==='/api/docs'||url.pathname==='/api/docs/')&&req.method==='GET')return file(req,res,path.join(frontendRoot,'api-docs.html'));
@@ -77,9 +80,9 @@ export const server=http.createServer((req,res)=>requestContext.run({actor:null,
    if(handled)return;
   }
   if(url.pathname==='/api/health')return json(res,200,{ok:true,people:all('people').length});
-  if(url.pathname==='/api/state'&&req.method==='GET')return json(res,200,{people:all('people'),relationships:all('relationships'),sources:all('sources'),media:all('media'),documents:all('documents'),journeys:all('journeys'),military:all('military'),documentInbox:all('documentInbox')});
+  if(url.pathname==='/api/state'&&req.method==='GET')return json(res,200,{people:all('people'),relationships:all('relationships'),sources:all('sources'),media:all('media'),documents:all('documents'),journeys:all('journeys'),military:all('military'),documentInbox:all('documentInbox'),researchLeads:all('researchLeads'),researchRuns:all('researchRuns')});
   if(url.pathname==='/api/library'&&req.method==='GET')return json(res,200,JSON.parse(readFileSync(path.join(root,'library.json'),'utf8')));
-  if(url.pathname==='/api/export'&&req.method==='GET'){res.setHeader('Content-Disposition','attachment; filename="family-archive-export.json"');return json(res,200,{exportedAt:new Date().toISOString(),people:all('people'),relationships:all('relationships'),sources:all('sources'),media:all('media'),documents:all('documents'),journeys:all('journeys'),military:all('military'),documentInbox:all('documentInbox')});}
+  if(url.pathname==='/api/export'&&req.method==='GET'){res.setHeader('Content-Disposition','attachment; filename="family-archive-export.json"');return json(res,200,{exportedAt:new Date().toISOString(),people:all('people'),relationships:all('relationships'),sources:all('sources'),media:all('media'),documents:all('documents'),journeys:all('journeys'),military:all('military'),documentInbox:all('documentInbox'),researchLeads:all('researchLeads'),researchRuns:all('researchRuns')});}
   if(url.pathname==='/api/people'&&req.method==='POST'){
    const input=await body(req),p=person(input);let rel;
    if(input.relation){const r=input.relation;rel=relationship({...r,fromId:r.direction==='toNew'?r.existingId:p.id,toId:r.direction==='toNew'?p.id:r.existingId});validateRelationship(rel,[...all('people'),p],all('relationships'));}

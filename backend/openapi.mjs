@@ -1,3 +1,4 @@
+import {addResearchOpenAPI} from './research-openapi.mjs';
 function writableSocialLink(){return {type:'object',additionalProperties:false,required:['label','url'],properties:{label:{type:'string',minLength:1,maxLength:80},url:{type:'string',format:'uri',pattern:'^https://',maxLength:2048}}};}
 const ref=name=>({$ref:`#/components/schemas/${name}`});
 const string=(description='')=>({type:'string',description});
@@ -79,3 +80,5 @@ paths['/document-inbox/{id}']={get:get('getInboxDocument','Read a document and i
 paths['/document-inbox/{id}'].patch.description+=' Family sessions can edit title, description and linked people. Processing status, transcriptions, findings and evidence links require the owner API token. Original bytes, filename, checksum and upload provenance are immutable.';
 for(const operations of Object.values(paths))for(const [method,op]of Object.entries(operations))if(['post','patch','put','delete'].includes(method))op.security=[{archiveToken:[]}];
 export const openapi={openapi:'3.1.0',info:{title:'Family Archive API',version:'1.0.0',description:'Public reads. Writes require a family-code session (POST /api/session with personId and code) or an Authorization: Bearer API token. Every family-data change is recorded in the public audit log. PATCH requires current versions; no deletion endpoints. Family names are self-selected, not independently verified.'},servers:[{url:'/api/v1',description:'Archive origin (public HTTPS or local network)'}],paths,components:{schemas,securitySchemes:{archiveToken:{type:'http',scheme:'bearer',description:'Owner API token; keep private. Browser editors use HttpOnly family-code session cookies.'}}}};
+
+addResearchOpenAPI(openapi);

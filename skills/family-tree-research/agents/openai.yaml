@@ -1,0 +1,4 @@
+interface:
+  display_name: "Family Tree Research"
+  short_description: "Genealogy research with a persistent evidence loop"
+  default_prompt: "Use $family-tree-research to work a bounded batch of genealogy leads, verify the evidence, save the results, and queue the next questions."

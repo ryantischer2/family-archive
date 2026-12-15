@@ -16,6 +16,8 @@ export async function archiveRequest(route,options={}){
  if(path==='/export')return response({exportedAt:new Date().toISOString(),...state});
  if(path==='/audit'||path==='/v1/audit')return response({items:state.audit||[],nextBefore:null,startedAt:'2026-12-13T00:00:00Z'});
  if(path==='/library')return response([]);
+ if(path==='/v1/research-plan')return response({items:[],limit:5});
+ if(path==='/v1/research-leads'||path==='/v1/research-runs')return response({items:[],total:0,offset:0,limit:50});
  if(path==='/v1/dates')return response(buildFamilyDates(state));
  if(path==='/openapi.json')return fetch(archivePath('api/openapi.json'));
  if(path==='/v1/health')return response({ok:true,demo:true,people:state.people.length});

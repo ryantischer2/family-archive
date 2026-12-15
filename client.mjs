@@ -27,6 +27,17 @@ export class FamilyArchiveAPI {
   if(!response.ok)throw new ArchiveApiError(data.error||'Archive request failed.',response.status);
   return data;
  }
+ researchLeads(query={}){return this.request('GET','/research-leads',{query});}
+ researchLead(id){return this.request('GET','/research-leads/'+encodeURIComponent(id));}
+ createResearchLead(input){return this.request('POST','/research-leads',{json:input});}
+ updateResearchLead(id,input){return this.request('PATCH','/research-leads/'+encodeURIComponent(id),{json:input});}
+ recordResearchAttempt(id,input){return this.request('POST','/research-leads/'+encodeURIComponent(id)+'/attempts',{json:input});}
+ researchPlan(){return this.request('GET','/research-plan');}
+ researchStats(){return this.request('GET','/research-stats');}
+ researchRuns(query={}){return this.request('GET','/research-runs',{query});}
+ researchRun(id){return this.request('GET','/research-runs/'+encodeURIComponent(id));}
+ createResearchRun(input={limit:5}){return this.request('POST','/research-runs',{json:input});}
+ updateResearchRun(id,input){return this.request('PATCH','/research-runs/'+encodeURIComponent(id),{json:input});}
  people(query={}){return this.request('GET','/people',{query});}
  documentInbox(query={}){return this.request('GET','/document-inbox',{query});}
  inboxDocument(id){return this.request('GET','/document-inbox/'+encodeURIComponent(id));}

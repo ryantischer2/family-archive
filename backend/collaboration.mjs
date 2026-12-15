@@ -62,10 +62,10 @@ export function createCollaboration({db,dataDir,get,all,json,body,error}){
  function authorize(req){const editor=actor(req);if(!editor)throw error('Pick who you are and enter the family code before making changes.',401);requestContext.getStore().actor=editor;}
  function record(kind,item,old){
   const editor=requestContext.getStore()?.actor;
-  if(!editor||!['people','relationships','sources','media','journeys','military','documents','documentInbox'].includes(kind))return;
+  if(!editor||!['people','relationships','sources','media','journeys','military','documents','documentInbox','researchLeads','researchRuns'].includes(kind))return;
   const changes=[...new Set([...Object.keys(old||{}),...Object.keys(item)])].filter(k=>!['id','version','updatedAt','createdAt'].includes(k)&&JSON.stringify(old?.[k])!==JSON.stringify(item[k])).map(field=>({field,before:old?.[field]??null,after:item[field]??null}));
   if(!changes.length)return;
-  const label=item.name||item.title||(kind==='relationships'?`${get('people',item.fromId)?.name||item.fromId} · ${item.type} · ${get('people',item.toId)?.name||item.toId}`:item.personId?get('people',item.personId)?.name:item.id)||item.id;
+  const label=item.name||item.title||item.question||(kind==='relationships'?`${get('people',item.fromId)?.name||item.fromId} · ${item.type} · ${get('people',item.toId)?.name||item.toId}`:item.personId?get('people',item.personId)?.name:item.id)||item.id;
   append({action:old?'updated':'created',kind,entityId:item.id,label,actor:editor,changes});
  }
  return {handle,authorize,record};

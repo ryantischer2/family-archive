@@ -1,6 +1,6 @@
 {
   "name": "family-archive",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "A self-hosted family tree, memories and genealogy archive with a versioned API and public audit log.",
   "type": "module",
   "license": "MIT",
